@@ -1,0 +1,6 @@
+*.npz
+*.jpg
+*.png
+things/
+.ipynb_checkpoints/
+.DS_Store
