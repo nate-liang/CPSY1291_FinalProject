@@ -13,6 +13,8 @@ Within categories, a text-based model of object names gains on the image network
 - Fruit and vegetable are merged into produce, to reach the minimum count.
 - Objects in more than one chosen category are left out.
 - Minimum: 50 train triplets per category after removing overlaps. 50 and 40 only differ by home decor, which we don't need.
+- Clothing is left out because we have decided that it is ambiguous. It's both defined by being worn and its members look fairly alike, so it doesn't fit cleanly on either side.
+- Categories of plant, hardware, arts and crafts supply, and weapon were dropped for having fewer than 50 train triplets after removing overlaps. (not found in the groups we are using)
 
 | Category | Type |
 |---|---|
