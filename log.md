@@ -9,3 +9,8 @@ I created a folder on my Desktop called 'CPSY1291' and then downloaded the thing
 - Downloaded `category-level_description` from the same OSF folder. It explains the category files and their columns.
 - Added `.gitignore` so data files and Jupyter backups never get uploaded.
 - Started `notebooks/01_category_counts.ipynb`. It loads the object names and the test and train triplets (the test count matches A2), checks which data files we have, and loads the category file.
+
+### Dec 13 - Kathleen 
+- Made many categorization decisions and created decision.md to log all the finals changes I want to make for how to categorize the data.
+- Downloaded `spose_embedding_66d_sorted.txt` from the THINGS odd-one-out repository on OSF (https://osf.io/f5rn6, folder `data`). The 66-dimension human embedding fit to the odd-one-out judgments, used as our human ceiling.
+- Downloaded `semantic-embedding_sensevec-augmented-with-wordvec_things.csv` from the THINGS database on OSF (https://osf.io/jum2f, folder `02_object-level/semantic-embedding_things`). Word sense vectors for each object name, with word vectors filling in missing ones. Used as our text model.
