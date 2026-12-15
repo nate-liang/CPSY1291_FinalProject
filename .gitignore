@@ -4,3 +4,8 @@
 things/
 .ipynb_checkpoints/
 .DS_Store
+.cache/
+outputs/
+__pycache__/
+
+!data/things1854_clip.npz

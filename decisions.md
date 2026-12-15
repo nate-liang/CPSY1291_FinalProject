@@ -32,3 +32,13 @@ Within categories, a text-based model of object names gains on the image network
 
 ## Limits
 With only 3 appearance categories against 9 use categories, any comparison of categories is exploratory. The triplet-level difference is the main test.
+
+
+## Dec 15 - Changes to the plan after the December 14 email
+
+- The main comparison will use image and text encoders from the same CLIP model. The earlier ResNet and word-vector choices above are superseded for the main comparison.
+- Keep the final seven categories listed in the email: mammal and produce on the appearance side; tool, container, electronic device, vehicle, and sports equipment on the function side. Mammal uses the existing category column; produce combines fruit and vegetables.
+- Preserve the original overlap rule across the full candidate list before dropping categories with fewer than 50 training judgments. The next coding step will apply these filters to the aligned data.
+- Compare text correctness minus image correctness on the same judgments. Confidence intervals should resample objects because different triplets share objects.
+- The THINGS human embedding is a supporting estimate of how predictable people's choices are. Evaluate it on test judgments only, and describe it as an estimate rather than a measured noise ceiling.
+- The current notebook deliverable covers loading and aligning the data. Text wording, feature preparation, and the scoring analysis remain to be reviewed in the next step. An earlier exploratory scoring run was moved outside the repository and is documented in the log.

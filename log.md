@@ -14,3 +14,10 @@ I created a folder on my Desktop called 'CPSY1291' and then downloaded the thing
 - Made many categorization decisions and created decision.md to log all the finals changes I want to make for how to categorize the data.
 - Downloaded `spose_embedding_66d_sorted.txt` from the THINGS odd-one-out repository on OSF (https://osf.io/f5rn6, folder `data`). The 66-dimension human embedding fit to the odd-one-out judgments, used as our human ceiling.
 - Downloaded semantic-embedding_sensevec-augmented-with-wordvec_things.csv from the THINGS database on OSF, https://osf.io/jum2f, folder 02_object-level, semantic-embedding_things. Word sense vectors for each object name, with word vectors filling in missing ones. Used as our text model. 10 objects still have no vector and are left out for every model.
+
+### Dec 15 - Nathan
+
+- Started `notebooks/02_data_alignment.ipynb`. It loads the 1,854 object IDs and CLIP image features from the course data, maps the training and test judgment IDs to the feature-file order, and aligns the category table by `uniqueID`.
+- Checked that the object IDs match across files and that the judgment counts match A2 (4,120,663 training and 88,448 test). Combined fruit and vegetables into produce and printed counts for the seven planned categories before overlap removal. Category filtering and model scoring are still next.
+- Added the files needed to run the notebooks under `data/`, including a smaller archive containing the existing CLIP image features and compressed training judgments. Included the THINGS license, added `requirements.txt`, and updated the README with setup instructions.
+- Fixed the missing training-judgment load in `01_category_counts.ipynb` and updated both notebooks to use the included data.
