@@ -21,3 +21,12 @@ I created a folder on my Desktop called 'CPSY1291' and then downloaded the thing
 - Checked that the object IDs match across files and that the judgment counts match A2 (4,120,663 training and 88,448 test). Combined fruit and vegetables into produce and printed counts for the seven planned categories before overlap removal. Category filtering and model scoring are still next.
 - Added the files needed to run the notebooks under `data/`, including a smaller archive containing the existing CLIP image features and compressed training judgments. Included the THINGS license, added `requirements.txt`, and updated the README with setup instructions.
 - Fixed the missing training-judgment load in `01_category_counts.ipynb` and updated both notebooks to use the included data.
+
+## Dec 17 - Changes after the feedback
+
+- Hypothesis is a different question from the one in our proposal, which compared the network with how much people agree with each other. We changed it because almost no triplets inside a single category were judged more than once.
+- The THINGS human embedding is reported as an estimate of how predictable people are, not a noise ceiling. This replaces "human ceiling" above.
+- Visual variety: for each category, the average distance between its objects in low-level image features, an early ResNet-18 layer if available, otherwise pixels. Exploratory.
+- Overlap order: categories below the minimum are dropped first, then objects that belong to more than one of the remaining categories are left out, and counts are redone. This replaces the overlap bullet in the Dec 15 section. Agreed with Nate from counts only, before any model results. Applying the rule across all 11 candidates would have removed objects shared with categories we don't use, cutting tool from 594 to 62 triplets.
+- Category source: the 53 THINGSplus categories. Mammal is one of these 53. Produce is our merge of fruit and vegetable.
+- Updated limits to reflect the categories we were using to train.
