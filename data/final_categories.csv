@@ -1,0 +1,556 @@
+object,category,type
+aardvark,mammal,appearance
+alpaca,mammal,appearance
+anteater,mammal,appearance
+antelope,mammal,appearance
+badger,mammal,appearance
+bat1,mammal,appearance
+bear,mammal,appearance
+beaver,mammal,appearance
+bison,mammal,appearance
+boar,mammal,appearance
+bull,mammal,appearance
+calf1,mammal,appearance
+camel,mammal,appearance
+cat,mammal,appearance
+cheetah,mammal,appearance
+chihuahua,mammal,appearance
+chinchilla,mammal,appearance
+chipmunk,mammal,appearance
+cougar,mammal,appearance
+cow,mammal,appearance
+coyote,mammal,appearance
+dalmatian,mammal,appearance
+deer,mammal,appearance
+dog,mammal,appearance
+dolphin,mammal,appearance
+donkey,mammal,appearance
+elephant,mammal,appearance
+ferret,mammal,appearance
+fox,mammal,appearance
+gazelle,mammal,appearance
+giraffe,mammal,appearance
+goat,mammal,appearance
+gopher,mammal,appearance
+gorilla,mammal,appearance
+groundhog,mammal,appearance
+guinea_pig,mammal,appearance
+hamster,mammal,appearance
+hedgehog,mammal,appearance
+hippopotamus,mammal,appearance
+horse,mammal,appearance
+hyena,mammal,appearance
+kangaroo,mammal,appearance
+kitten,mammal,appearance
+koala,mammal,appearance
+lamb,mammal,appearance
+leopard,mammal,appearance
+lion,mammal,appearance
+llama,mammal,appearance
+manatee,mammal,appearance
+meerkat,mammal,appearance
+mole,mammal,appearance
+mongoose,mammal,appearance
+monkey,mammal,appearance
+moose,mammal,appearance
+mouse1,mammal,appearance
+orangutan,mammal,appearance
+otter,mammal,appearance
+panda,mammal,appearance
+panther,mammal,appearance
+pig,mammal,appearance
+piglet,mammal,appearance
+platypus,mammal,appearance
+polar_bear,mammal,appearance
+pony,mammal,appearance
+poodle,mammal,appearance
+porcupine,mammal,appearance
+possum,mammal,appearance
+pug,mammal,appearance
+puppy,mammal,appearance
+rabbit,mammal,appearance
+raccoon,mammal,appearance
+ram,mammal,appearance
+rat,mammal,appearance
+reindeer,mammal,appearance
+rhinoceros,mammal,appearance
+seal,mammal,appearance
+sheep,mammal,appearance
+skunk,mammal,appearance
+sloth,mammal,appearance
+squirrel,mammal,appearance
+tiger,mammal,appearance
+walrus,mammal,appearance
+warthog,mammal,appearance
+weasel,mammal,appearance
+whale,mammal,appearance
+wolf,mammal,appearance
+yak,mammal,appearance
+zebra,mammal,appearance
+apple,produce,appearance
+artichoke,produce,appearance
+arugula,produce,appearance
+asparagus,produce,appearance
+avocado,produce,appearance
+banana,produce,appearance
+beet,produce,appearance
+bell_pepper,produce,appearance
+berry,produce,appearance
+blackberry,produce,appearance
+blueberry,produce,appearance
+bok_choy,produce,appearance
+broccoli,produce,appearance
+brussels_sprouts,produce,appearance
+cabbage,produce,appearance
+cantaloupe,produce,appearance
+carrot,produce,appearance
+cauliflower,produce,appearance
+celery,produce,appearance
+cherry,produce,appearance
+chickpea,produce,appearance
+chive,produce,appearance
+cilantro,produce,appearance
+coconut,produce,appearance
+corn,produce,appearance
+cranberry,produce,appearance
+cucumber,produce,appearance
+eggplant,produce,appearance
+fig,produce,appearance
+fruit,produce,appearance
+garlic,produce,appearance
+gourd,produce,appearance
+grape,produce,appearance
+grapefruit,produce,appearance
+green_beans,produce,appearance
+jalapeno,produce,appearance
+kale,produce,appearance
+kiwi,produce,appearance
+leek,produce,appearance
+lemon,produce,appearance
+lettuce,produce,appearance
+lime,produce,appearance
+mango,produce,appearance
+melon,produce,appearance
+mulberry,produce,appearance
+okra,produce,appearance
+onion,produce,appearance
+orange,produce,appearance
+papaya,produce,appearance
+parsley,produce,appearance
+pea,produce,appearance
+peach,produce,appearance
+pear,produce,appearance
+pepper2,produce,appearance
+pineapple,produce,appearance
+plum,produce,appearance
+pomegranate,produce,appearance
+potato,produce,appearance
+prune,produce,appearance
+pumpkin,produce,appearance
+radish,produce,appearance
+raisin,produce,appearance
+raspberry,produce,appearance
+rhubarb,produce,appearance
+scallion,produce,appearance
+spinach,produce,appearance
+sprouts,produce,appearance
+squash,produce,appearance
+star_fruit,produce,appearance
+strawberry,produce,appearance
+sweet_potato,produce,appearance
+tomato,produce,appearance
+vegetable,produce,appearance
+watermelon,produce,appearance
+zucchini,produce,appearance
+air_pump,tool,use
+anvil,tool,use
+axe,tool,use
+backscratcher,tool,use
+blowtorch,tool,use
+bottle_opener,tool,use
+broom,tool,use
+brush,tool,use
+can_opener,tool,use
+chain,tool,use
+chisel,tool,use
+chopsticks,tool,use
+cleaver,tool,use
+clipper1,tool,use
+corkscrew,tool,use
+crank,tool,use
+crowbar,tool,use
+duster,tool,use
+eggbeater,tool,use
+file1,tool,use
+flyswatter,tool,use
+fork,tool,use
+fountain_pen,tool,use
+funnel,tool,use
+gavel,tool,use
+grater,tool,use
+grinder,tool,use
+hammer,tool,use
+hoe,tool,use
+hose,tool,use
+icepick,tool,use
+jack,tool,use
+knife,tool,use
+ladder,tool,use
+ladle,tool,use
+letter_opener,tool,use
+lighter,tool,use
+magnifier,tool,use
+magnifying_glass,tool,use
+mallet,tool,use
+marker,tool,use
+match,tool,use
+mop,tool,use
+nail_clippers,tool,use
+nail_file,tool,use
+needle,tool,use
+nutcracker,tool,use
+paintbrush,tool,use
+peeler,tool,use
+pen,tool,use
+pencil,tool,use
+pencil_sharpener,tool,use
+penlight,tool,use
+pickax,tool,use
+pin,tool,use
+pitchfork,tool,use
+pliers,tool,use
+plunger,tool,use
+pocketknife,tool,use
+poker,tool,use
+polisher,tool,use
+punch2,tool,use
+quill,tool,use
+rake,tool,use
+ratchet,tool,use
+razor,tool,use
+rolling_pin,tool,use
+rope,tool,use
+ruler,tool,use
+sandpaper,tool,use
+saw,tool,use
+sawhorse,tool,use
+scalpel,tool,use
+scissors,tool,use
+scoop,tool,use
+scraper,tool,use
+screwdriver,tool,use
+shears,tool,use
+shovel,tool,use
+sickle,tool,use
+sledgehammer,tool,use
+soldering_iron,tool,use
+spatula,tool,use
+spoon,tool,use
+squeegee,tool,use
+stamp2,tool,use
+staple_gun,tool,use
+sweeper,tool,use
+tape_measure,tool,use
+tongs,tool,use
+tool,tool,use
+trident,tool,use
+trowel,tool,use
+tweezers,tool,use
+vise,tool,use
+wedge,tool,use
+wire_cutters,tool,use
+wrench,tool,use
+aquarium,container,use
+ashtray,container,use
+backpack,container,use
+bag,container,use
+ballot_box,container,use
+bank,container,use
+barrel,container,use
+basket,container,use
+bathtub,container,use
+beaker,container,use
+bedpan,container,use
+bin,container,use
+birdbath,container,use
+birdcage,container,use
+bottle,container,use
+bowl,container,use
+box,container,use
+breadbox,container,use
+briefcase,container,use
+bucket,container,use
+cabinet,container,use
+cage,container,use
+can,container,use
+canister,container,use
+chest2,container,use
+closet,container,use
+coffee_pot,container,use
+coffin,container,use
+container,container,use
+coop,container,use
+crate,container,use
+cup,container,use
+doghouse,container,use
+drawer,container,use
+dresser,container,use
+duffel_bag,container,use
+dumpster,container,use
+filing_cabinet,container,use
+fishbowl,container,use
+flask,container,use
+footbath,container,use
+glass,container,use
+goblet,container,use
+hatbox,container,use
+honeypot,container,use
+hot-water_bottle,container,use
+hot_tub,container,use
+inkwell,container,use
+jar,container,use
+jug,container,use
+keg,container,use
+kettle,container,use
+locker,container,use
+luggage,container,use
+lunchbox,container,use
+mailbox,container,use
+matchbox,container,use
+measuring_cup,container,use
+mold1,container,use
+mug,container,use
+nightstand,container,use
+oilcan,container,use
+pan,container,use
+paper_bag,container,use
+petri_dish,container,use
+piggy_bank,container,use
+pillbox,container,use
+pitcher,container,use
+pocket,container,use
+pot,container,use
+purse,container,use
+saltshaker,container,use
+sandbag,container,use
+sarcophagus,container,use
+shaker,container,use
+shopping_basket,container,use
+shopping_cart,container,use
+suitcase,container,use
+swimming_pool,container,use
+syringe,container,use
+tank2,container,use
+teacup,container,use
+teapot,container,use
+tent,container,use
+terrarium,container,use
+test_tube,container,use
+thermos,container,use
+toolbox,container,use
+trashcan,container,use
+trunk,container,use
+tupperware,container,use
+urn,container,use
+vase,container,use
+vial,container,use
+wallet,container,use
+water_bottle,container,use
+wheelbarrow,container,use
+wine_bottle,container,use
+wine_cooler,container,use
+wineglass,container,use
+wok,container,use
+air_conditioner,electronic device,use
+amplifier,electronic device,use
+blender,electronic device,use
+camcorder,electronic device,use
+camera2,electronic device,use
+cash_machine,electronic device,use
+cd_player,electronic device,use
+cellphone,electronic device,use
+centrifuge,electronic device,use
+coffeemaker,electronic device,use
+computer,electronic device,use
+computer_screen,electronic device,use
+copier,electronic device,use
+defibrillator,electronic device,use
+dishwasher,electronic device,use
+dryer,electronic device,use
+electric_chair,electronic device,use
+fan,electronic device,use
+food_processor,electronic device,use
+freezer,electronic device,use
+generator,electronic device,use
+hairdryer,electronic device,use
+hotplate,electronic device,use
+icemaker,electronic device,use
+incubator,electronic device,use
+iron,electronic device,use
+joystick,electronic device,use
+juicer2,electronic device,use
+jukebox,electronic device,use
+lamp,electronic device,use
+laptop,electronic device,use
+microphone,electronic device,use
+microwave,electronic device,use
+mixer,electronic device,use
+modem,electronic device,use
+mouse2,electronic device,use
+music_box,electronic device,use
+pinball,electronic device,use
+polygraph,electronic device,use
+printer,electronic device,use
+projector,electronic device,use
+radio,electronic device,use
+record_player,electronic device,use
+refrigerator,electronic device,use
+remote_control,electronic device,use
+router,electronic device,use
+scanner,electronic device,use
+screen1,electronic device,use
+sewing_machine,electronic device,use
+shredder,electronic device,use
+slicer,electronic device,use
+slot_machine,electronic device,use
+smoke_alarm,electronic device,use
+stereo,electronic device,use
+tablet,electronic device,use
+tape_recorder,electronic device,use
+television,electronic device,use
+toaster,electronic device,use
+toaster_oven,electronic device,use
+turntable,electronic device,use
+vending_machine,electronic device,use
+waffle_iron,electronic device,use
+washing_machine,electronic device,use
+webcam,electronic device,use
+airboat,vehicle,use
+aircraft_carrier,vehicle,use
+airplane,vehicle,use
+ambulance,vehicle,use
+bike,vehicle,use
+boat,vehicle,use
+buggy,vehicle,use
+bulldozer,vehicle,use
+bus,vehicle,use
+camper,vehicle,use
+canoe,vehicle,use
+car,vehicle,use
+carriage,vehicle,use
+cart,vehicle,use
+chariot,vehicle,use
+cruise_ship,vehicle,use
+dirt_bike,vehicle,use
+ferry,vehicle,use
+firetruck,vehicle,use
+forklift,vehicle,use
+garbage_truck,vehicle,use
+go-kart,vehicle,use
+golf_cart,vehicle,use
+gondola,vehicle,use
+hearse,vehicle,use
+helicopter,vehicle,use
+hot-air_balloon,vehicle,use
+hovercraft,vehicle,use
+humvee,vehicle,use
+jeep,vehicle,use
+jet,vehicle,use
+jetski,vehicle,use
+kayak,vehicle,use
+limousine,vehicle,use
+minivan,vehicle,use
+motorcycle,vehicle,use
+police_car,vehicle,use
+quad,vehicle,use
+raft,vehicle,use
+rickshaw,vehicle,use
+roadsweeper,vehicle,use
+rocket,vehicle,use
+sailboat,vehicle,use
+school_bus,vehicle,use
+scooter,vehicle,use
+seaplane,vehicle,use
+ship,vehicle,use
+snowmobile,vehicle,use
+snowplow,vehicle,use
+space_shuttle,vehicle,use
+speedboat,vehicle,use
+station_wagon,vehicle,use
+steamroller,vehicle,use
+stroller,vehicle,use
+submarine,vehicle,use
+subway,vehicle,use
+taxi,vehicle,use
+tractor,vehicle,use
+train,vehicle,use
+tricycle,vehicle,use
+trolley,vehicle,use
+truck,vehicle,use
+tugboat,vehicle,use
+unicycle,vehicle,use
+van,vehicle,use
+wagon,vehicle,use
+wheelchair,vehicle,use
+yacht,vehicle,use
+balance_beam,sports equipment,use
+ball,sports equipment,use
+barbell,sports equipment,use
+baseball,sports equipment,use
+baseball_bat,sports equipment,use
+baseball_glove,sports equipment,use
+basketball,sports equipment,use
+basketball_hoop,sports equipment,use
+bat2,sports equipment,use
+baton3,sports equipment,use
+baton4,sports equipment,use
+beachball,sports equipment,use
+bobsled,sports equipment,use
+bowling_ball,sports equipment,use
+boxing_gloves,sports equipment,use
+cleat,sports equipment,use
+dart,sports equipment,use
+dartboard,sports equipment,use
+dumbbell,sports equipment,use
+exerciser,sports equipment,use
+face_mask,sports equipment,use
+flipper,sports equipment,use
+football,sports equipment,use
+football_helmet,sports equipment,use
+frisbee,sports equipment,use
+goggles,sports equipment,use
+golf_club,sports equipment,use
+helmet,sports equipment,use
+hockey_stick,sports equipment,use
+home_plate,sports equipment,use
+iceskate,sports equipment,use
+javelin,sports equipment,use
+jump_rope,sports equipment,use
+kneepad,sports equipment,use
+mouthpiece,sports equipment,use
+oar,sports equipment,use
+paddle,sports equipment,use
+ping-pong_table,sports equipment,use
+puck,sports equipment,use
+punching_bag,sports equipment,use
+racket,sports equipment,use
+rollerblade,sports equipment,use
+rollerskate,sports equipment,use
+saddle,sports equipment,use
+scuba,sports equipment,use
+ski,sports equipment,use
+ski_boots,sports equipment,use
+ski_pole,sports equipment,use
+snorkel,sports equipment,use
+snowboard,sports equipment,use
+snowshoe,sports equipment,use
+soccer_ball,sports equipment,use
+springboard,sports equipment,use
+stopwatch,sports equipment,use
+surfboard,sports equipment,use
+target,sports equipment,use
+tee,sports equipment,use
+tennis_ball,sports equipment,use
+trampoline,sports equipment,use
+volleyball,sports equipment,use
+wetsuit,sports equipment,use
