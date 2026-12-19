@@ -46,3 +46,5 @@ I created a folder on my Desktop called 'CPSY1291' and then downloaded the thing
 - Analyzed Nate’s paired_predictions.csv (2,378 training judgments, all objects matching final_categories.csv). Images outperformed text in every category except vehicle.
 - Found a gap of 0.097 in the predicted direction, but it was not statistically reliable (bootstrap interval −0.05 to 0.25; jackknife interval −0.01 to 0.20). Excluding ambiguous names left the gap unchanged at 0.097.
 - Electronic devices behaved like appearance categories, with images ahead by 0.13. Marked this finding as exploratory only.
+
+- 

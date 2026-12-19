@@ -46,3 +46,16 @@ With only 2 appearance categories against 5 use categories, any comparison of ca
 - Compare text correctness minus image correctness on the same judgments. Confidence intervals should resample objects because different triplets share objects.
 - The THINGS human embedding is a supporting estimate of how predictable people's choices are. Evaluate it on test judgments only, and describe it as an estimate rather than a measured noise ceiling.
 - The current notebook deliverable covers loading and aligning the data. Text wording, feature preparation, and the scoring analysis remain to be reviewed in the next step. An earlier exploratory scoring run was moved outside the repository and is documented in the log.
+
+## Dec 19 - Labels, CLIP features
+
+- Image features: Re-encoded all 1,854 images using the official OpenAI ViT-B/32 checkpoint after the course features showed only 0.92–0.97 cosine similarity across 16 test images.
+- Text input: Used plain object names from the THINGSplus Word column, without sentence templates; fixed before scoring.
+- Ambiguous names: Identified 18 objects sharing names with other THINGS objects, potentially causing CLIP text ambiguity. Baton3 and baton4 also share identical text features.
+- Robustness check: Ran the main test on all triplets, then repeated it excluding triplets containing any of the 18 ambiguous objects. This decision was made before examining model accuracies.
+
+
+Human Estimate  log:
+- Scored the THINGS embedding on validation data because test judgments were limited to tool and container.
+- Validation data may have been used during embedding fitting, making results slightly optimistic. Small category samples (16–76) also motivated pooled reporting by group.
+- Scored the THINGS human embedding on the validation set as an estimate of how predictable people are (0.64 on all validation judgments, which confirms the row order). Within our categories it was 0.62 for appearance (69 judgments) and 0.60 for function (192 judgments), so people were about equally predictable in both groups. Per-category estimates rest on 16 to 76 judgments each and are rough.
