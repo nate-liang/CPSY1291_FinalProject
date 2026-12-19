@@ -30,5 +30,15 @@ I created a folder on my Desktop called 'CPSY1291' and then downloaded the thing
 - Overlap order: categories below the minimum are dropped first, then objects that belong to more than one of the remaining categories are left out, and counts are redone. Applying the rule across all 11 candidates would have removed objects shared with categories we don't use, cutting tool from 594 to 62 triplets.
 - Category source: the 53 THINGSplus categories. Mammal is one of these 53. Produce is our merge of fruit and vegetable.
 - Updated limits to reflect the categories we were using to train.
+<<<<<<< HEAD
 - Restored the final categories cell in 01_category_counts.ipynb and saved the final categories to data/final_categories.csv for scoring.
 - Counted within-category triplets in the validation set to decide where to score the human embedding.
+=======
+
+### Dec 18 - Nathan
+
+- Added `03_clip_paired_predictions.ipynb` to predict the odd one out using CLIP image features and CLIP text features from the object names.
+- Kept the seven selected categories and removed objects belonging to more than one of those categories. Objects shared with categories we had dropped were kept. The remaining training counts were mammal 401, produce 243, tool 594, container 661, electronic device 149, vehicle 184, and sports equipment 146.
+- Checked the CLIP checkpoint and compared features from 16 photographs with the course's saved image features. They did not match closely enough, so re-encoded all 1,854 photographs with the same model used for text.
+- Saved 2,378 training and 36 test judgments in `outputs/clip_paired/paired_predictions.csv`. Each row includes the objects, category, human choice, both model choices, and whether each model was correct, so Kathleen can use it for the stats. Checked for duplicate rows and verified sample predictions with separate cosine calculations. Neither model had any ties.
+>>>>>>> 68f097805b8d8da97fb7b62d176dc3a9a1f55404
