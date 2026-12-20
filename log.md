@@ -47,7 +47,8 @@ I created a folder on my Desktop called 'CPSY1291' and then downloaded the thing
 - Found a gap of 0.097 in the predicted direction, but it was not statistically reliable (bootstrap interval −0.05 to 0.25; jackknife interval −0.01 to 0.20). Excluding ambiguous names left the gap unchanged at 0.097.
 - Electronic devices behaved like appearance categories, with images ahead by 0.13. Marked this finding as exploratory only.
 
--
+- 
+
 
 ### Dec 19 - Nathan
 
