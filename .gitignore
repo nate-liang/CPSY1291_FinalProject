@@ -9,3 +9,5 @@ outputs/
 __pycache__/
 
 !data/things1854_clip.npz
+
+!data/things1854_visual.npz
