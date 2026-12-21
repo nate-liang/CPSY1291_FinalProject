@@ -47,13 +47,3 @@ I created a folder on my Desktop called 'CPSY1291' and then downloaded the thing
 - Found a gap of 0.097 in the predicted direction, but it was not statistically reliable (bootstrap interval −0.05 to 0.25; jackknife interval −0.01 to 0.20). Excluding ambiguous names left the gap unchanged at 0.097.
 - Electronic devices behaved like appearance categories, with images ahead by 0.13. Marked this finding as exploratory only.
 
-- 
-
-
-### Dec 19 - Nathan
-
-- Added `05_visual_variety.ipynb` to measure average cosine distance between object pairs in each category using early ResNet-18 features. Used the same objects as the CLIP comparison and excluded self-comparisons.
-- Saved the seven category values to `outputs/visual_variety/category_visual_variety.csv`. Checked the pair counts and verified the average distances with a separate calculation.
-- Average visual variety was 0.0250 across appearance categories and 0.0265 across function categories. The category correlation with text-minus-image accuracy was -0.145; with only seven categories this is descriptive, and does not give a clear explanation of the model gap.
-
-- Dropped the untrained ResNet prediction baseline because the main comparison uses paired CLIP encoders. Early pretrained ResNet features are used only to describe visual variety. Included those features in a compact archive so that notebook runs from the repo data.
