@@ -2,7 +2,7 @@
 
 **Kathleen Li and Nathan Liang**
 
-We compare how well CLIP predicts people's odd-one-out choices from pictures versus object names. We ask whether the difference between the two models changes for categories based on appearance, such as mammals, versus categories based on use, such as tools.
+We compare how well CLIP predicts people's odd-one-out choices from pictures versus object names. We ask whether the difference between the two encoders change for categories based on appearance, such as mammals, versus categories based on use, such as tools.
 
 ## Data
 
@@ -67,7 +67,7 @@ For the human-embedding section, change `THINGS_DIR` to the folder containing `s
 - `outputs/clip_paired/paired_predictions.csv`: the objects, category, human choice, both model choices, and correctness for every eligible judgment.
 - `outputs/visual_variety/category_visual_variety.csv`: average visual distance within each of the seven categories.
 
-The main gap is about 9.7 percentage points in the predicted direction. Images outperform text in six of seven categories, but their advantage is smaller overall in function categories. Both uncertainty intervals include zero, so we cannot establish a reliable difference between the groups.
+The main gap is about 9.7 percentage points in the predicted direction. Images outperform text in six of seven categories. Both uncertainty intervals include zero, bootstrap −5.3 to 25.2 points and jackknife −0.6 to 20.0 points, so we cannot establish a reliable difference between the groups.
 
 The checkpoint and most generated outputs are excluded from Git. The prediction CSV was added separately so it could be shared.
 
