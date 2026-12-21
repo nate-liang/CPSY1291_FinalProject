@@ -41,7 +41,7 @@ Install NumPy and pandas:
 python -m pip install -r requirements.txt
 ```
 
-Open the notebooks in Jupyter or VS Code and run their cells in order. Notebooks 02 and 05 use the files in `data/` and can run from either the repository root or the notebooks folder.
+Open the notebooks in Jupyter or VS Code and run their cells in order. The notebooks read THINGS data from the course folder, found automatically at `~/Desktop/CPSY1291/things` or set with `CPSY1291_THINGS`. The repository `data/` folder holds only our category list and the THINGS license.
 
 ### CLIP Predictions
 
