@@ -41,7 +41,7 @@ Install NumPy and pandas:
 python -m pip install -r requirements.txt
 ```
 
-Open the notebooks in Jupyter or VS Code and run their cells in order. The notebooks read THINGS data from the course folder, found automatically at `~/Desktop/CPSY1291/things` or set with `CPSY1291_THINGS`. The repository `data/` folder holds only our category list and the THINGS license.
+Open the notebooks in Jupyter or VS Code and run their cells in order. All notebooks read THINGS data from the course folder. Set the `CPSY1291_THINGS` environment variable to that folder, or put it at `~/Desktop/CPSY1291/things`. The repository `data/` folder only holds our category list and the THINGS license.
 
 ### CLIP Predictions
 
@@ -60,7 +60,7 @@ The CLIP checkpoint downloads on the first run. If downloading it manually, save
 
 Notebook 04 reads `data/final_categories.csv` and `outputs/clip_paired/paired_predictions.csv`. The prediction CSV is already on GitHub, so CLIP does not need to be rerun to analyze it.
 
-For the human-embedding section, change `THINGS_DIR` to the folder containing `spose_embedding_66d_sorted.txt` and the validation judgments. Notebook 01 also has a local validation-file path and saves categories relative to the notebooks folder; check those paths before rerunning it.
+The human-embedding section also reads `spose_embedding_66d_sorted.txt` and the validation judgments from the same course folder.
 
 ## Saved Results
 
