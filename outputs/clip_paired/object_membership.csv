@@ -1,0 +1,1855 @@
+object_id,concept,text_input,category,excluded_overlap,included_main,group
+0,aardvark,aardvark,mammal,False,True,appearance
+1,abacus,abacus,,False,False,
+2,accordion,accordion,,False,False,
+3,acorn,acorn,,False,False,
+4,air_conditioner,air conditioner,electronic device,False,True,function
+5,air_mattress,air mattress,,False,False,
+6,air_pump,air pump,tool,False,True,function
+7,airbag,airbag,,False,False,
+8,airboat,airboat,vehicle,False,True,function
+9,aircraft_carrier,aircraft carrier,vehicle,False,True,function
+10,airplane,airplane,vehicle,False,True,function
+11,album,album,,False,False,
+12,alligator,alligator,,False,False,
+13,almond,almond,,False,False,
+14,aloe,aloe,,False,False,
+15,alpaca,alpaca,mammal,False,True,appearance
+16,altar,altar,,False,False,
+17,aluminum_foil,aluminum foil,,False,False,
+18,amber,amber,,False,False,
+19,ambulance,ambulance,vehicle,False,True,function
+20,amplifier,amplifier,electronic device,False,True,function
+21,anchor,anchor,,False,False,
+22,ankle,ankle,,False,False,
+23,anklet,anklet,,False,False,
+24,ant,ant,,False,False,
+25,anteater,anteater,mammal,False,True,appearance
+26,antelope,antelope,mammal,False,True,appearance
+27,antenna,antenna,,False,False,
+28,anvil,anvil,tool,False,True,function
+29,appetizer,appetizer,,False,False,
+30,apple,apple,produce,False,True,appearance
+31,apple_tree,apple tree,,False,False,
+32,applesauce,applesauce,,False,False,
+33,apron,apron,,False,False,
+34,aquarium,aquarium,container,False,True,function
+35,arch,arch,,False,False,
+36,arm,arm,,False,False,
+37,armor,armor,,False,False,
+38,arrow,arrow,,False,False,
+39,artichoke,artichoke,produce,False,True,appearance
+40,arugula,arugula,produce,False,True,appearance
+41,ashtray,ashtray,container,False,True,function
+42,asparagus,asparagus,produce,False,True,appearance
+43,avocado,avocado,produce,False,True,appearance
+44,awning,awning,,False,False,
+45,axe,axe,tool,False,True,function
+46,baby,baby,,False,False,
+47,backdrop,backdrop,,False,False,
+48,backgammon,backgammon,,False,False,
+49,backpack,backpack,container,False,True,function
+50,backscratcher,backscratcher,tool,False,True,function
+51,bacon,bacon,,False,False,
+52,badge,badge,,False,False,
+53,badger,badger,mammal,False,True,appearance
+54,bag,bag,container,False,True,function
+55,bagel,bagel,,False,False,
+56,bagpipe,bagpipe,,False,False,
+57,baklava,baklava,,False,False,
+58,balance_beam,balance beam,sports equipment,False,True,function
+59,ball,ball,sports equipment,False,True,function
+60,balloon,balloon,,False,False,
+61,ballot_box,ballot box,container,False,True,function
+62,bamboo,bamboo,,False,False,
+63,banana,banana,produce,False,True,appearance
+64,banana_peel,banana peel,,False,False,
+65,banana_split,banana split,,False,False,
+66,bandage,bandage,,False,False,
+67,bandanna,bandanna,,False,False,
+68,banjo,banjo,,False,False,
+69,bank,bank,container,False,True,function
+70,banner,banner,,False,False,
+71,barbed_wire,barbed wire,,False,False,
+72,barbell,barbell,sports equipment,False,True,function
+73,barcode,barcode,,False,False,
+74,bark,bark,,False,False,
+75,barnacle,barnacle,,False,False,
+76,barrel,barrel,container,False,True,function
+77,barrette,barrette,,False,False,
+78,baseball,baseball,sports equipment,False,True,function
+79,baseball_bat,baseball bat,sports equipment,False,True,function
+80,baseball_glove,baseball glove,sports equipment,False,True,function
+81,basil,basil,,False,False,
+82,basket,basket,container,False,True,function
+83,basketball,basketball,sports equipment,False,True,function
+84,basketball_hoop,basketball hoop,sports equipment,False,True,function
+85,bassinet,bassinet,,False,False,
+86,bassoon,bassoon,,False,False,
+87,bat1,bat,mammal,False,True,appearance
+88,bat2,bat,sports equipment,False,True,function
+89,bathmat,bathmat,,False,False,
+90,bathrobe,bathrobe,,False,False,
+91,bathtub,bathtub,container,False,True,function
+92,baton1,baton,,False,False,
+93,baton2,baton,,False,False,
+94,baton3,baton,sports equipment,False,True,function
+95,baton4,baton,sports equipment,False,True,function
+96,batter,batter,,False,False,
+97,battery,battery,,False,False,
+98,bazooka,bazooka,,False,False,
+99,beachball,beachball,sports equipment,False,True,function
+100,bead,bead,,False,False,
+101,beaker,beaker,container,False,True,function
+102,bean,bean,,False,False,
+103,beanbag,beanbag,,False,False,
+104,beanie,beanie,,False,False,
+105,bear,bear,mammal,False,True,appearance
+106,beard,beard,,False,False,
+107,beaver,beaver,mammal,False,True,appearance
+108,bed,bed,,False,False,
+109,bedpan,bedpan,container,False,True,function
+110,bedpost,bedpost,,False,False,
+111,bee,bee,,False,False,
+112,beehive,beehive,,False,False,
+113,beer,beer,,False,False,
+114,beet,beet,produce,False,True,appearance
+115,beetle,beetle,,False,False,
+116,bell,bell,,False,False,
+117,bell_pepper,bell pepper,produce,False,True,appearance
+118,belt,belt,,False,False,
+119,belt_buckle,belt buckle,,False,False,
+120,bench,bench,,False,False,
+121,berry,berry,produce,False,True,appearance
+122,bib,bib,,False,False,
+123,bike,bike,vehicle,False,True,function
+124,bikini,bikini,,False,False,
+125,bin,bin,container,False,True,function
+126,binder,binder,,False,False,
+127,binoculars,binoculars,,False,False,
+128,bird,bird,,False,False,
+129,birdbath,birdbath,container,False,True,function
+130,birdcage,birdcage,container,False,True,function
+131,birdhouse,birdhouse,,False,False,
+132,birthday_cake,birthday cake,,False,False,
+133,biscuit,biscuit,,False,False,
+134,bison,bison,mammal,False,True,appearance
+135,blackberry,blackberry,produce,False,True,appearance
+136,blanket,blanket,,False,False,
+137,blazer,blazer,,False,False,
+138,blender,blender,electronic device,False,True,function
+139,blimp,blimp,,False,False,
+140,blind,blind,,False,False,
+141,blinder,blinder,,False,False,
+142,blindfold,blindfold,,False,False,
+143,block,block,,False,False,
+144,blouse,blouse,,False,False,
+145,blower,blower,,True,False,
+146,blowfish,blowfish,,False,False,
+147,blowgun,blowgun,,False,False,
+148,blowtorch,blowtorch,tool,False,True,function
+149,blueberry,blueberry,produce,False,True,appearance
+150,boa,boa,,False,False,
+151,boar,boar,mammal,False,True,appearance
+152,board,board,,False,False,
+153,board_game,board game,,False,False,
+154,boat,boat,vehicle,False,True,function
+155,bobsled,bobsled,sports equipment,False,True,function
+156,bok_choy,bok choy,produce,False,True,appearance
+157,bolo_tie,bolo tie,,False,False,
+158,bologna,bologna,,False,False,
+159,bolt,bolt,,False,False,
+160,bomb,bomb,,False,False,
+161,bone,bone,,False,False,
+162,bongo,bongo,,False,False,
+163,bonnet,bonnet,,False,False,
+164,bonsai,bonsai,,False,False,
+165,book,book,,False,False,
+166,bookmark,bookmark,,False,False,
+167,bookshelf,bookshelf,,False,False,
+168,boomerang,boomerang,,False,False,
+169,boot,boot,,False,False,
+170,bottle,bottle,container,False,True,function
+171,bottle_opener,bottle opener,tool,False,True,function
+172,boulder,boulder,,False,False,
+173,bouquet,bouquet,,False,False,
+174,bow1,bow,,False,False,
+175,bow2,bow,,False,False,
+176,bow3,bow,,False,False,
+177,bowl,bowl,container,False,True,function
+178,bowler_hat,bowler hat,,False,False,
+179,bowling_ball,bowling ball,sports equipment,False,True,function
+180,bowtie,bowtie,,False,False,
+181,box,box,container,False,True,function
+182,boxer_shorts,boxer shorts,,False,False,
+183,boxing_gloves,boxing gloves,sports equipment,False,True,function
+184,boy,boy,,False,False,
+185,bra,bra,,False,False,
+186,brace,brace,,False,False,
+187,bracelet1,bracelet,,False,False,
+188,bracelet2,bracelet,,False,False,
+189,bracket,bracket,,False,False,
+190,braid,braid,,False,False,
+191,brake,brake,,False,False,
+192,branch,branch,,False,False,
+193,brass_knuckles,brass knuckles,,False,False,
+194,bread,bread,,False,False,
+195,breadbox,breadbox,container,False,True,function
+196,breadstick,breadstick,,False,False,
+197,breakfast,breakfast,,False,False,
+198,breathalyzer,breathalyzer,,False,False,
+199,brick,brick,,False,False,
+200,briefcase,briefcase,container,False,True,function
+201,broccoli,broccoli,produce,False,True,appearance
+202,brooch,brooch,,False,False,
+203,broom,broom,tool,False,True,function
+204,brownie,brownie,,False,False,
+205,brush,brush,tool,False,True,function
+206,brussels_sprouts,brussels sprouts,produce,False,True,appearance
+207,bubble,bubble,,False,False,
+208,bubble_wrap,bubble wrap,,False,False,
+209,bucket,bucket,container,False,True,function
+210,buckle,buckle,,False,False,
+211,buffet,buffet,,False,False,
+212,bug,bug,,False,False,
+213,buggy,buggy,vehicle,False,True,function
+214,bull,bull,mammal,False,True,appearance
+215,bulldozer,bulldozer,vehicle,False,True,function
+216,bullet,bullet,,False,False,
+217,bulletin_board,bulletin board,,False,False,
+218,bulletproof_vest,bulletproof vest,,False,False,
+219,bumper,bumper,,False,False,
+220,bun,bun,,False,False,
+221,bungee,bungee,,False,False,
+222,bunkbed,bunkbed,,False,False,
+223,buoy,buoy,,False,False,
+224,burner,burner,,False,False,
+225,burrito,burrito,,False,False,
+226,bus,bus,vehicle,False,True,function
+227,bush,bush,,False,False,
+228,butter,butter,,False,False,
+229,butterfly,butterfly,,False,False,
+230,button1,button,,False,False,
+231,button2,button,,False,False,
+232,cabbage,cabbage,produce,False,True,appearance
+233,cabinet,cabinet,container,False,True,function
+234,cable,cable,,False,False,
+235,cactus,cactus,,False,False,
+236,cage,cage,container,False,True,function
+237,cake,cake,,False,False,
+238,cake_mix,cake mix,,False,False,
+239,calamari,calamari,,False,False,
+240,calculator,calculator,,False,False,
+241,calf1,calf,mammal,False,True,appearance
+242,calf2,calf,,False,False,
+243,calzone,calzone,,False,False,
+244,camcorder,camcorder,electronic device,False,True,function
+245,camel,camel,mammal,False,True,appearance
+246,camera1,camera,,False,False,
+247,camera2,camera,electronic device,False,True,function
+248,camera_lens,camera lens,,False,False,
+249,camper,camper,vehicle,False,True,function
+250,can,can,container,False,True,function
+251,can_opener,can opener,tool,False,True,function
+252,candelabra,candelabra,,False,False,
+253,candle,candle,,False,False,
+254,candlestick,candlestick,,False,False,
+255,candy,candy,,False,False,
+256,candy_bar,candy bar,,False,False,
+257,candy_cane,candy cane,,False,False,
+258,cane,cane,,False,False,
+259,canister,canister,container,False,True,function
+260,cannon,cannon,,False,False,
+261,cannonball,cannonball,,False,False,
+262,canoe,canoe,vehicle,False,True,function
+263,cantaloupe,cantaloupe,produce,False,True,appearance
+264,canvas,canvas,,False,False,
+265,cap,cap,,False,False,
+266,cape,cape,,False,False,
+267,car,car,vehicle,False,True,function
+268,car_door,car door,,False,False,
+269,car_seat,car seat,,False,False,
+270,caramel,caramel,,False,False,
+271,card,card,,False,False,
+272,cardboard,cardboard,,False,False,
+273,cardigan,cardigan,,False,False,
+274,cardinal,cardinal,,False,False,
+275,carousel,carousel,,False,False,
+276,carriage,carriage,vehicle,False,True,function
+277,carrot,carrot,produce,False,True,appearance
+278,cart,cart,vehicle,False,True,function
+279,cash_machine,cash machine,electronic device,False,True,function
+280,cash_register,cash register,,False,False,
+281,cashew,cashew,,False,False,
+282,casserole,casserole,,False,False,
+283,cassette,cassette,,False,False,
+284,cat,cat,mammal,False,True,appearance
+285,catapult,catapult,,False,False,
+286,caterpillar,caterpillar,,False,False,
+287,catfish,catfish,,False,False,
+288,cauliflower,cauliflower,produce,False,True,appearance
+289,caviar,caviar,,False,False,
+290,cd_player,cd player,electronic device,False,True,function
+291,celery,celery,produce,False,True,appearance
+292,cello,cello,,False,False,
+293,cellphone,cellphone,electronic device,False,True,function
+294,cement_mixer,cement mixer,,False,False,
+295,centerpiece,centerpiece,,False,False,
+296,centrifuge,centrifuge,electronic device,False,True,function
+297,cereal,cereal,,False,False,
+298,chain,chain,tool,False,True,function
+299,chainsaw,chainsaw,,True,False,
+300,chair,chair,,False,False,
+301,chalice,chalice,,False,False,
+302,chalk,chalk,,False,False,
+303,chalkboard,chalkboard,,False,False,
+304,champagne,champagne,,False,False,
+305,chandelier,chandelier,,False,False,
+306,chaps,chaps,,False,False,
+307,charcoal,charcoal,,False,False,
+308,charger,charger,,False,False,
+309,chariot,chariot,vehicle,False,True,function
+310,checkbook,checkbook,,False,False,
+311,checkers,checkers,,False,False,
+312,cheese,cheese,,False,False,
+313,cheeseburger,cheeseburger,,False,False,
+314,cheesecake,cheesecake,,False,False,
+315,cheetah,cheetah,mammal,False,True,appearance
+316,cherry,cherry,produce,False,True,appearance
+317,chess_piece,chess piece,,False,False,
+318,chessboard,chessboard,,False,False,
+319,chest1,chest,,False,False,
+320,chest2,chest,container,False,True,function
+321,chick,chick,,False,False,
+322,chicken1,chicken,,False,False,
+323,chicken2,chicken,,False,False,
+324,chicken_wire,chicken wire,,False,False,
+325,chickpea,chickpea,produce,False,True,appearance
+326,chihuahua,chihuahua,mammal,False,True,appearance
+327,chili,chili,,False,False,
+328,chime,chime,,False,False,
+329,chimney,chimney,,False,False,
+330,chin,chin,,False,False,
+331,chinaware,chinaware,,False,False,
+332,chinchilla,chinchilla,mammal,False,True,appearance
+333,chip,chip,,False,False,
+334,chipmunk,chipmunk,mammal,False,True,appearance
+335,chips,chips,,False,False,
+336,chisel,chisel,tool,False,True,function
+337,chive,chive,produce,False,True,appearance
+338,chocolate,chocolate,,False,False,
+339,chopsticks,chopsticks,tool,False,True,function
+340,christmas_card,christmas card,,False,False,
+341,christmas_tree,christmas tree,,False,False,
+342,chute,chute,,False,False,
+343,cigar,cigar,,False,False,
+344,cigarette,cigarette,,False,False,
+345,cigarette_butt,cigarette butt,,False,False,
+346,cigarette_holder,cigarette holder,,False,False,
+347,cilantro,cilantro,produce,False,True,appearance
+348,cinnamon,cinnamon,,False,False,
+349,clam,clam,,False,False,
+350,clarinet,clarinet,,False,False,
+351,clasp,clasp,,False,False,
+352,clay,clay,,False,False,
+353,cleat,cleat,sports equipment,False,True,function
+354,cleaver,cleaver,tool,False,True,function
+355,clipboard,clipboard,,False,False,
+356,clipper1,clipper,tool,False,True,function
+357,clipper2,clipper,,False,False,
+358,cloak,cloak,,False,False,
+359,clock,clock,,False,False,
+360,closet,closet,container,False,True,function
+361,clothes,clothes,,False,False,
+362,clothesline,clothesline,,False,False,
+363,clothespin,clothespin,,False,False,
+364,cloud,cloud,,False,False,
+365,clove,clove,,False,False,
+366,clover,clover,,False,False,
+367,coal,coal,,False,False,
+368,coaster,coaster,,False,False,
+369,coat,coat,,False,False,
+370,coat_rack,coat rack,,False,False,
+371,cobra,cobra,,False,False,
+372,cockatoo,cockatoo,,False,False,
+373,cockroach,cockroach,,False,False,
+374,cocktail,cocktail,,False,False,
+375,coconut,coconut,produce,False,True,appearance
+376,cocoon,cocoon,,False,False,
+377,coffee,coffee,,False,False,
+378,coffee_bean,coffee bean,,False,False,
+379,coffee_filter,coffee filter,,False,False,
+380,coffee_pot,coffee pot,container,False,True,function
+381,coffee_table,coffee table,,False,False,
+382,coffeemaker,coffeemaker,electronic device,False,True,function
+383,coffin,coffin,container,False,True,function
+384,coil,coil,,False,False,
+385,coin,coin,,False,False,
+386,coleslaw,coleslaw,,False,False,
+387,collar,collar,,False,False,
+388,column,column,,False,False,
+389,comb,comb,,False,False,
+390,combination_lock,combination lock,,False,False,
+391,comic_book,comic book,,False,False,
+392,compass,compass,,False,False,
+393,compost,compost,,False,False,
+394,computer,computer,electronic device,False,True,function
+395,computer_screen,computer screen,electronic device,False,True,function
+396,confetti,confetti,,False,False,
+397,contact_lens,contact lens,,False,False,
+398,container,container,container,False,True,function
+399,cooker,cooker,,True,False,
+400,cookie,cookie,,False,False,
+401,cookie_cutter,cookie cutter,,False,False,
+402,cookie_sheet,cookie sheet,,False,False,
+403,cooler,cooler,,False,False,
+404,coop,coop,container,False,True,function
+405,copier,copier,electronic device,False,True,function
+406,coral,coral,,False,False,
+407,cord,cord,,False,False,
+408,cordon_bleu,cordon bleu,,False,False,
+409,cork,cork,,False,False,
+410,corkboard,corkboard,,False,False,
+411,corkscrew,corkscrew,tool,False,True,function
+412,corn,corn,produce,False,True,appearance
+413,cornbread,cornbread,,False,False,
+414,cornhusk,cornhusk,,False,False,
+415,cornmeal,cornmeal,,False,False,
+416,cornucopia,cornucopia,,False,False,
+417,corsage,corsage,,False,False,
+418,corset,corset,,False,False,
+419,costume,costume,,False,False,
+420,cot,cot,,False,False,
+421,cotton_candy,cotton candy,,False,False,
+422,couch,couch,,False,False,
+423,cougar,cougar,mammal,False,True,appearance
+424,counter,counter,,False,False,
+425,coverall,coverall,,False,False,
+426,cow,cow,mammal,False,True,appearance
+427,coyote,coyote,mammal,False,True,appearance
+428,crab,crab,,False,False,
+429,cracker,cracker,,False,False,
+430,cranberry,cranberry,produce,False,True,appearance
+431,crane,crane,,False,False,
+432,crank,crank,tool,False,True,function
+433,crate,crate,container,False,True,function
+434,crayfish,crayfish,,False,False,
+435,crayon,crayon,,False,False,
+436,cream,cream,,False,False,
+437,cream_cheese,cream cheese,,False,False,
+438,credit_card,credit card,,False,False,
+439,creme_brulee,creme brulee,,False,False,
+440,crepe,crepe,,False,False,
+441,crib,crib,,False,False,
+442,croissant,croissant,,False,False,
+443,cross,cross,,False,False,
+444,crossbow,crossbow,,False,False,
+445,crouton,crouton,,False,False,
+446,crow,crow,,False,False,
+447,crowbar,crowbar,tool,False,True,function
+448,crown,crown,,False,False,
+449,crucifix,crucifix,,False,False,
+450,cruise_ship,cruise ship,vehicle,False,True,function
+451,crumb,crumb,,False,False,
+452,crutch,crutch,,False,False,
+453,crystal1,crystal,,False,False,
+454,crystal2,crystal,,False,False,
+455,crystal_ball,crystal ball,,False,False,
+456,cuckoo_clock,cuckoo clock,,False,False,
+457,cucumber,cucumber,produce,False,True,appearance
+458,cufflink,cufflink,,False,False,
+459,cummerbund,cummerbund,,False,False,
+460,cup,cup,container,False,True,function
+461,cupcake,cupcake,,False,False,
+462,curb,curb,,False,False,
+463,curling_iron,curling iron,,True,False,
+464,curry,curry,,False,False,
+465,curtain,curtain,,False,False,
+466,cushion,cushion,,False,False,
+467,cutting_board,cutting board,,False,False,
+468,cymbal,cymbal,,False,False,
+469,dagger,dagger,,False,False,
+470,daisy,daisy,,False,False,
+471,dalmatian,dalmatian,mammal,False,True,appearance
+472,dandelion,dandelion,,False,False,
+473,dart,dart,sports equipment,False,True,function
+474,dartboard,dartboard,sports equipment,False,True,function
+475,dashboard,dashboard,,False,False,
+476,deer,deer,mammal,False,True,appearance
+477,defibrillator,defibrillator,electronic device,False,True,function
+478,denture,denture,,False,False,
+479,deodorant,deodorant,,False,False,
+480,desk,desk,,False,False,
+481,dessert,dessert,,False,False,
+482,detonator,detonator,,False,False,
+483,dial,dial,,False,False,
+484,diamond,diamond,,False,False,
+485,diaper,diaper,,False,False,
+486,dice,dice,,False,False,
+487,dip,dip,,False,False,
+488,dirt_bike,dirt bike,vehicle,False,True,function
+489,dish,dish,,False,False,
+490,dishrag,dishrag,,False,False,
+491,dishwasher,dishwasher,electronic device,False,True,function
+492,dishwashing_liquid,dishwashing liquid,,False,False,
+493,diskette,diskette,,False,False,
+494,diving_board,diving board,,False,False,
+495,dog,dog,mammal,False,True,appearance
+496,dogfood,dogfood,,False,False,
+497,doghouse,doghouse,container,False,True,function
+498,doily,doily,,False,False,
+499,doll,doll,,False,False,
+500,dollhouse,dollhouse,,False,False,
+501,dolly,dolly,,False,False,
+502,dolphin,dolphin,mammal,False,True,appearance
+503,domino,domino,,False,False,
+504,donkey,donkey,mammal,False,True,appearance
+505,donut,donut,,False,False,
+506,door,door,,False,False,
+507,doorbell,doorbell,,False,False,
+508,doorhandle,doorhandle,,False,False,
+509,doorknob,doorknob,,False,False,
+510,doorknocker,doorknocker,,False,False,
+511,doormat,doormat,,False,False,
+512,doorstop,doorstop,,False,False,
+513,dough,dough,,False,False,
+514,dragonfly,dragonfly,,False,False,
+515,drain,drain,,False,False,
+516,drawer,drawer,container,False,True,function
+517,dreidel,dreidel,,False,False,
+518,dress,dress,,False,False,
+519,dresser,dresser,container,False,True,function
+520,drill,drill,,True,False,
+521,drink,drink,,False,False,
+522,drum,drum,,False,False,
+523,drumstick,drumstick,,False,False,
+524,dryer,dryer,electronic device,False,True,function
+525,duck,duck,,False,False,
+526,duckling,duckling,,False,False,
+527,duct,duct,,False,False,
+528,duct_tape,duct tape,,False,False,
+529,duffel_bag,duffel bag,container,False,True,function
+530,dumbbell,dumbbell,sports equipment,False,True,function
+531,dumbwaiter,dumbwaiter,,False,False,
+532,dumpling,dumpling,,False,False,
+533,dumpster,dumpster,container,False,True,function
+534,duster,duster,tool,False,True,function
+535,dustpan,dustpan,,True,False,
+536,dynamite,dynamite,,False,False,
+537,eagle,eagle,,False,False,
+538,ear,ear,,False,False,
+539,earplug,earplug,,False,False,
+540,earring,earring,,False,False,
+541,earwig,earwig,,False,False,
+542,easel,easel,,False,False,
+543,easter_egg,easter egg,,False,False,
+544,eclair,eclair,,False,False,
+545,eel,eel,,False,False,
+546,egg,egg,,False,False,
+547,egg_roll,egg roll,,False,False,
+548,eggbeater,eggbeater,tool,False,True,function
+549,eggnog,eggnog,,False,False,
+550,eggplant,eggplant,produce,False,True,appearance
+551,eggshell,eggshell,,False,False,
+552,elbow,elbow,,False,False,
+553,electric_chair,electric chair,electronic device,False,True,function
+554,elephant,elephant,mammal,False,True,appearance
+555,emerald,emerald,,False,False,
+556,enchilada,enchilada,,False,False,
+557,engine,engine,,False,False,
+558,envelope,envelope,,False,False,
+559,eraser,eraser,,False,False,
+560,espresso,espresso,,False,False,
+561,exerciser,exerciser,sports equipment,False,True,function
+562,exhaust_pipe,exhaust pipe,,False,False,
+563,extinguisher,extinguisher,,False,False,
+564,eye,eye,,False,False,
+565,eye_patch,eye patch,,False,False,
+566,eyedropper,eyedropper,,False,False,
+567,eyeliner,eyeliner,,False,False,
+568,eyepiece,eyepiece,,False,False,
+569,face,face,,False,False,
+570,face_mask,face mask,sports equipment,False,True,function
+571,fan,fan,electronic device,False,True,function
+572,fast_food,fast food,,False,False,
+573,faucet,faucet,,False,False,
+574,feather,feather,,False,False,
+575,fence,fence,,False,False,
+576,fencepost,fencepost,,False,False,
+577,fern,fern,,False,False,
+578,ferret,ferret,mammal,False,True,appearance
+579,ferris_wheel,ferris wheel,,False,False,
+580,ferry,ferry,vehicle,False,True,function
+581,fig,fig,produce,False,True,appearance
+582,figurine,figurine,,False,False,
+583,file1,file,tool,False,True,function
+584,file2,file,,False,False,
+585,filing_cabinet,filing cabinet,container,False,True,function
+586,film,film,,False,False,
+587,filter,filter,,False,False,
+588,finger,finger,,False,False,
+589,fingerprint,fingerprint,,False,False,
+590,fire,fire,,False,False,
+591,fire_alarm,fire alarm,,False,False,
+592,fire_hydrant,fire hydrant,,False,False,
+593,fire_pit,fire pit,,False,False,
+594,firecracker,firecracker,,False,False,
+595,fireplace,fireplace,,False,False,
+596,firetruck,firetruck,vehicle,False,True,function
+597,firewood,firewood,,False,False,
+598,fireworks,fireworks,,False,False,
+599,first-aid_kit,first-aid kit,,False,False,
+600,fish,fish,,False,False,
+601,fishbowl,fishbowl,container,False,True,function
+602,fishhook,fishhook,,False,False,
+603,fishing_pole,fishing pole,,False,False,
+604,fishnet_stockings,fishnet stockings,,False,False,
+605,flag,flag,,False,False,
+606,flagpole,flagpole,,False,False,
+607,flamethrower,flamethrower,,False,False,
+608,flamingo,flamingo,,False,False,
+609,flan,flan,,False,False,
+610,flashbulb,flashbulb,,False,False,
+611,flashlight,flashlight,,False,False,
+612,flask,flask,container,False,True,function
+613,flatiron,flatiron,,False,False,
+614,flip_flop,flip-flop,,False,False,
+615,flipper,flipper,sports equipment,False,True,function
+616,float,float,,False,False,
+617,floss,floss,,False,False,
+618,flour,flour,,False,False,
+619,flower,flower,,False,False,
+620,flute,flute,,False,False,
+621,fly,fly,,False,False,
+622,flypaper,flypaper,,False,False,
+623,flyswatter,flyswatter,tool,False,True,function
+624,foam,foam,,False,False,
+625,folder,folder,,False,False,
+626,fondue,fondue,,False,False,
+627,food_processor,food processor,electronic device,False,True,function
+628,foot,foot,,False,False,
+629,football,football,sports equipment,False,True,function
+630,football_helmet,football helmet,sports equipment,False,True,function
+631,footbath,footbath,container,False,True,function
+632,footprint,footprint,,False,False,
+633,footrest,footrest,,False,False,
+634,fork,fork,tool,False,True,function
+635,forklift,forklift,vehicle,False,True,function
+636,fossil,fossil,,False,False,
+637,fountain_pen,fountain pen,tool,False,True,function
+638,fox,fox,mammal,False,True,appearance
+639,frame,frame,,False,False,
+640,freezer,freezer,electronic device,False,True,function
+641,french_fries,french fries,,False,False,
+642,french_horn,french horn,,False,False,
+643,frisbee,frisbee,sports equipment,False,True,function
+644,frog,frog,,False,False,
+645,fruit,fruit,produce,False,True,appearance
+646,fruitcake,fruitcake,,False,False,
+647,fudge,fudge,,False,False,
+648,fungus,fungus,,False,False,
+649,funnel,funnel,tool,False,True,function
+650,fur_coat,fur coat,,False,False,
+651,furnace,furnace,,False,False,
+652,fuse,fuse,,False,False,
+653,gallows,gallows,,False,False,
+654,game,game,,False,False,
+655,garbage,garbage,,False,False,
+656,garbage_truck,garbage truck,vehicle,False,True,function
+657,gargoyle,gargoyle,,False,False,
+658,garlic,garlic,produce,False,True,appearance
+659,garter,garter,,False,False,
+660,gas_mask,gas mask,,False,False,
+661,gasket,gasket,,False,False,
+662,gate,gate,,False,False,
+663,gauge,gauge,,False,False,
+664,gauze,gauze,,False,False,
+665,gavel,gavel,tool,False,True,function
+666,gazelle,gazelle,mammal,False,True,appearance
+667,gear,gear,,False,False,
+668,gearshift,gearshift,,False,False,
+669,gel,gel,,False,False,
+670,gem,gem,,False,False,
+671,generator,generator,electronic device,False,True,function
+672,gift,gift,,False,False,
+673,ginger,ginger,,False,False,
+674,gingerbread_man,gingerbread man,,False,False,
+675,giraffe,giraffe,mammal,False,True,appearance
+676,girl,girl,,False,False,
+677,glass,glass,container,False,True,function
+678,glasses,glasses,,False,False,
+679,globe,globe,,False,False,
+680,glove,glove,,False,False,
+681,glue,glue,,False,False,
+682,go-kart,go-kart,vehicle,False,True,function
+683,goalpost,goalpost,,False,False,
+684,goat,goat,mammal,False,True,appearance
+685,goblet,goblet,container,False,True,function
+686,goggles,goggles,sports equipment,False,True,function
+687,gold,gold,,False,False,
+688,goldfish,goldfish,,False,False,
+689,golf_cart,golf cart,vehicle,False,True,function
+690,golf_club,golf club,sports equipment,False,True,function
+691,gondola,gondola,vehicle,False,True,function
+692,gong,gong,,False,False,
+693,goose,goose,,False,False,
+694,gopher,gopher,mammal,False,True,appearance
+695,gorilla,gorilla,mammal,False,True,appearance
+696,gourd,gourd,produce,False,True,appearance
+697,graffiti,graffiti,,False,False,
+698,grain,grain,,False,False,
+699,gramophone,gramophone,,False,False,
+700,granite,granite,,False,False,
+701,granola,granola,,False,False,
+702,grape,grape,produce,False,True,appearance
+703,grapefruit,grapefruit,produce,False,True,appearance
+704,grapevine,grapevine,,False,False,
+705,grass,grass,,False,False,
+706,grasshopper,grasshopper,,False,False,
+707,grate,grate,,False,False,
+708,grater,grater,tool,False,True,function
+709,gravel,gravel,,False,False,
+710,gravestone,gravestone,,False,False,
+711,gravy,gravy,,False,False,
+712,green_beans,green beans,produce,False,True,appearance
+713,grenade,grenade,,False,False,
+714,grill,grill,,False,False,
+715,grille,grille,,False,False,
+716,grinder,grinder,tool,False,True,function
+717,grits,grits,,False,False,
+718,groundhog,groundhog,mammal,False,True,appearance
+719,guacamole,guacamole,,False,False,
+720,guardrail,guardrail,,False,False,
+721,guillotine,guillotine,,False,False,
+722,guinea_pig,guinea pig,mammal,False,True,appearance
+723,guitar,guitar,,False,False,
+724,gum,gum,,False,False,
+725,gumball,gumball,,False,False,
+726,gumdrop,gumdrop,,False,False,
+727,gun,gun,,False,False,
+728,gurney,gurney,,False,False,
+729,gutter,gutter,,False,False,
+730,gyro,gyro,,False,False,
+731,gyroscope,gyroscope,,False,False,
+732,hail,hail,,False,False,
+733,hair,hair,,False,False,
+734,hairbrush,hairbrush,,False,False,
+735,hairdryer,hairdryer,electronic device,False,True,function
+736,hairnet,hairnet,,False,False,
+737,hairpin,hairpin,,False,False,
+738,hairspray,hairspray,,False,False,
+739,ham,ham,,False,False,
+740,hamburger,hamburger,,False,False,
+741,hammer,hammer,tool,False,True,function
+742,hammock,hammock,,False,False,
+743,hamster,hamster,mammal,False,True,appearance
+744,hand,hand,,False,False,
+745,handbrake,handbrake,,False,False,
+746,handcuff,handcuff,,False,False,
+747,handkerchief,handkerchief,,False,False,
+748,handle,handle,,False,False,
+749,handlebar,handlebar,,False,False,
+750,handprint,handprint,,False,False,
+751,hanger,hanger,,False,False,
+752,hard_disk,hard disk,,False,False,
+753,harmonica,harmonica,,False,False,
+754,harness,harness,,False,False,
+755,harp,harp,,False,False,
+756,hash,hash,,False,False,
+757,hat,hat,,False,False,
+758,hatbox,hatbox,container,False,True,function
+759,hatchet,hatchet,,False,False,
+760,hawk,hawk,,False,False,
+761,hay,hay,,False,False,
+762,headband,headband,,False,False,
+763,headdress,headdress,,False,False,
+764,headlamp,headlamp,,False,False,
+765,headlight,headlight,,False,False,
+766,headphones,headphones,,False,False,
+767,headrest,headrest,,False,False,
+768,headscarf,headscarf,,False,False,
+769,headset,headset,,False,False,
+770,hearing_aid,hearing aid,,False,False,
+771,hearse,hearse,vehicle,False,True,function
+772,heater,heater,,False,False,
+773,hedge,hedge,,False,False,
+774,hedgehog,hedgehog,mammal,False,True,appearance
+775,helicopter,helicopter,vehicle,False,True,function
+776,helmet,helmet,sports equipment,False,True,function
+777,highchair,highchair,,False,False,
+778,highlighter,highlighter,,False,False,
+779,hinge,hinge,,False,False,
+780,hip,hip,,False,False,
+781,hippopotamus,hippopotamus,mammal,False,True,appearance
+782,hobbyhorse,hobbyhorse,,False,False,
+783,hockey_stick,hockey stick,sports equipment,False,True,function
+784,hoe,hoe,tool,False,True,function
+785,hole,hole,,False,False,
+786,holster,holster,,False,False,
+787,home_plate,home plate,sports equipment,False,True,function
+788,honey,honey,,False,False,
+789,honeycomb,honeycomb,,False,False,
+790,honeypot,honeypot,container,False,True,function
+791,hood,hood,,False,False,
+792,hoodie,hoodie,,False,False,
+793,hook1,hook,,False,False,
+794,hook2,hook,,False,False,
+795,hookah,hookah,,False,False,
+796,hopscotch,hopscotch,,False,False,
+797,horn,horn,,False,False,
+798,horse,horse,mammal,False,True,appearance
+799,horseshoe,horseshoe,,False,False,
+800,hose,hose,tool,False,True,function
+801,hot-air_balloon,hot-air balloon,vehicle,False,True,function
+802,hot-water_bottle,hot-water bottle,container,False,True,function
+803,hot_chocolate,hot chocolate,,False,False,
+804,hot_tub,hot tub,container,False,True,function
+805,hotdog,hotdog,,False,False,
+806,hotplate,hotplate,electronic device,False,True,function
+807,hourglass,hourglass,,False,False,
+808,hovercraft,hovercraft,vehicle,False,True,function
+809,hubcap,hubcap,,False,False,
+810,hula_hoop,hula hoop,,False,False,
+811,hummingbird,hummingbird,,False,False,
+812,hummus,hummus,,False,False,
+813,humvee,humvee,vehicle,False,True,function
+814,hydrant,hydrant,,False,False,
+815,hyena,hyena,mammal,False,True,appearance
+816,ice,ice,,False,False,
+817,ice-cream_cone,ice-cream cone,,False,False,
+818,ice_cream,ice cream,,False,False,
+819,ice_cube,ice cube,,False,False,
+820,ice_pack,ice pack,,False,False,
+821,icemaker,icemaker,electronic device,False,True,function
+822,icepick,icepick,tool,False,True,function
+823,iceskate,iceskate,sports equipment,False,True,function
+824,icicle,icicle,,False,False,
+825,iguana,iguana,,False,False,
+826,incense,incense,,False,False,
+827,incubator,incubator,electronic device,False,True,function
+828,inhaler,inhaler,,False,False,
+829,ink,ink,,False,False,
+830,inkwell,inkwell,container,False,True,function
+831,insole,insole,,False,False,
+832,iron,iron,electronic device,False,True,function
+833,ironing_board,ironing board,,False,False,
+834,ivy,ivy,,False,False,
+835,jack,jack,tool,False,True,function
+836,jacket,jacket,,False,False,
+837,jackhammer,jackhammer,,True,False,
+838,jalapeno,jalapeno,produce,False,True,appearance
+839,jam,jam,,False,False,
+840,jar,jar,container,False,True,function
+841,javelin,javelin,sports equipment,False,True,function
+842,jeans,jeans,,False,False,
+843,jeep,jeep,vehicle,False,True,function
+844,jelly_bean,jelly bean,,False,False,
+845,jellyfish,jellyfish,,False,False,
+846,jersey,jersey,,False,False,
+847,jet,jet,vehicle,False,True,function
+848,jetski,jetski,vehicle,False,True,function
+849,jewel,jewel,,False,False,
+850,jewelry,jewelry,,False,False,
+851,jigsaw_puzzle,jigsaw puzzle,,False,False,
+852,joystick,joystick,electronic device,False,True,function
+853,jug,jug,container,False,True,function
+854,juice,juice,,False,False,
+855,juicer1,juicer,,False,False,
+856,juicer2,juicer,electronic device,False,True,function
+857,jukebox,jukebox,electronic device,False,True,function
+858,jump_rope,jump rope,sports equipment,False,True,function
+859,jumpsuit,jumpsuit,,False,False,
+860,kale,kale,produce,False,True,appearance
+861,kaleidoscope,kaleidoscope,,False,False,
+862,kangaroo,kangaroo,mammal,False,True,appearance
+863,kayak,kayak,vehicle,False,True,function
+864,kazoo,kazoo,,False,False,
+865,kebab,kebab,,False,False,
+866,keg,keg,container,False,True,function
+867,ketchup,ketchup,,False,False,
+868,kettle,kettle,container,False,True,function
+869,key,key,,False,False,
+870,keyboard,keyboard,,False,False,
+871,keyhole,keyhole,,False,False,
+872,kilt,kilt,,False,False,
+873,kimono,kimono,,False,False,
+874,kite,kite,,False,False,
+875,kitten,kitten,mammal,False,True,appearance
+876,kiwi,kiwi,produce,False,True,appearance
+877,knee,knee,,False,False,
+878,kneepad,kneepad,sports equipment,False,True,function
+879,knife,knife,tool,False,True,function
+880,knitting,knitting,,False,False,
+881,knitting_needle,knitting needle,,False,False,
+882,knob,knob,,False,False,
+883,knot,knot,,False,False,
+884,koala,koala,mammal,False,True,appearance
+885,lab_coat,lab coat,,False,False,
+886,ladder,ladder,tool,False,True,function
+887,ladle,ladle,tool,False,True,function
+888,ladybug,ladybug,,False,False,
+889,lamb,lamb,mammal,False,True,appearance
+890,lamb_chop,lamb chop,,False,False,
+891,lamp,lamp,electronic device,False,True,function
+892,lamppost,lamppost,,False,False,
+893,lampshade,lampshade,,False,False,
+894,landmine,landmine,,False,False,
+895,lantern,lantern,,False,False,
+896,lanyard,lanyard,,False,False,
+897,laptop,laptop,electronic device,False,True,function
+898,lasagna,lasagna,,False,False,
+899,laser_pointer,laser pointer,,False,False,
+900,latch,latch,,False,False,
+901,latte,latte,,False,False,
+902,laundry_basket,laundry basket,,False,False,
+903,lava,lava,,False,False,
+904,lavender,lavender,,False,False,
+905,lawnmower,lawnmower,,False,False,
+906,leaf,leaf,,False,False,
+907,leash,leash,,False,False,
+908,lectern,lectern,,False,False,
+909,leech,leech,,False,False,
+910,leek,leek,produce,False,True,appearance
+911,leg,leg,,False,False,
+912,leggings,leggings,,False,False,
+913,lego,lego,,False,False,
+914,lemon,lemon,produce,False,True,appearance
+915,lemonade,lemonade,,False,False,
+916,lens,lens,,False,False,
+917,leopard,leopard,mammal,False,True,appearance
+918,leotard,leotard,,False,False,
+919,letter_opener,letter opener,tool,False,True,function
+920,lettuce,lettuce,produce,False,True,appearance
+921,license_plate,license plate,,False,False,
+922,licorice,licorice,,False,False,
+923,lid,lid,,False,False,
+924,life_jacket,life jacket,,False,False,
+925,lifesaver,lifesaver,,False,False,
+926,light_switch,light switch,,False,False,
+927,lightbulb,lightbulb,,False,False,
+928,lighter,lighter,tool,False,True,function
+929,lightning_bug,lightning bug,,False,False,
+930,lime,lime,produce,False,True,appearance
+931,limousine,limousine,vehicle,False,True,function
+932,lingerie,lingerie,,False,False,
+933,lion,lion,mammal,False,True,appearance
+934,lip_balm,lip balm,,False,False,
+935,lip_gloss,lip gloss,,False,False,
+936,lipstick,lipstick,,False,False,
+937,lizard,lizard,,False,False,
+938,llama,llama,mammal,False,True,appearance
+939,lobster,lobster,,False,False,
+940,lock,lock,,False,False,
+941,locker,locker,container,False,True,function
+942,locket,locket,,False,False,
+943,log,log,,False,False,
+944,loincloth,loincloth,,False,False,
+945,lollipop,lollipop,,False,False,
+946,loom,loom,,False,False,
+947,loveseat,loveseat,,False,False,
+948,luggage,luggage,container,False,True,function
+949,lumber,lumber,,False,False,
+950,lunchbox,lunchbox,container,False,True,function
+951,macadamia,macadamia,,False,False,
+952,macaroni,macaroni,,False,False,
+953,machete,machete,,False,False,
+954,machine_gun,machine gun,,False,False,
+955,maggot,maggot,,False,False,
+956,magnet,magnet,,False,False,
+957,magnifier,magnifier,tool,False,True,function
+958,magnifying_glass,magnifying glass,tool,False,True,function
+959,mail,mail,,False,False,
+960,mailbox,mailbox,container,False,True,function
+961,makeup,makeup,,False,False,
+962,mallet,mallet,tool,False,True,function
+963,man,man,,False,False,
+964,manatee,manatee,mammal,False,True,appearance
+965,mandolin,mandolin,,False,False,
+966,mango,mango,produce,False,True,appearance
+967,manhole,manhole,,False,False,
+968,mannequin,mannequin,,False,False,
+969,mantle,mantle,,False,False,
+970,map,map,,False,False,
+971,maple_syrup,maple syrup,,False,False,
+972,marble,marble,,False,False,
+973,margarita,margarita,,False,False,
+974,marijuana,marijuana,,False,False,
+975,marker,marker,tool,False,True,function
+976,marmalade,marmalade,,False,False,
+977,marshmallow,marshmallow,,False,False,
+978,mascara,mascara,,False,False,
+979,mashed_potato,mashed potato,,False,False,
+980,mask,mask,,False,False,
+981,mast,mast,,False,False,
+982,mat,mat,,False,False,
+983,match,match,tool,False,True,function
+984,matchbox,matchbox,container,False,True,function
+985,mattress,mattress,,False,False,
+986,measuring_cup,measuring cup,container,False,True,function
+987,meat,meat,,False,False,
+988,meat_grinder,meat grinder,,False,False,
+989,meatball,meatball,,False,False,
+990,meatloaf,meatloaf,,False,False,
+991,medal,medal,,False,False,
+992,meerkat,meerkat,mammal,False,True,appearance
+993,megaphone,megaphone,,False,False,
+994,melon,melon,produce,False,True,appearance
+995,memory_stick,memory stick,,False,False,
+996,metal_detector,metal detector,,True,False,
+997,metronome,metronome,,False,False,
+998,microphone,microphone,electronic device,False,True,function
+999,microscope,microscope,,False,False,
+1000,microwave,microwave,electronic device,False,True,function
+1001,milk,milk,,False,False,
+1002,milkshake,milkshake,,False,False,
+1003,minivan,minivan,vehicle,False,True,function
+1004,mint,mint,,False,False,
+1005,mirror,mirror,,False,False,
+1006,missile,missile,,False,False,
+1007,mistletoe,mistletoe,,False,False,
+1008,mitten,mitten,,False,False,
+1009,mixer,mixer,electronic device,False,True,function
+1010,moccasin,moccasin,,False,False,
+1011,modem,modem,electronic device,False,True,function
+1012,mold1,mold,container,False,True,function
+1013,mold2,mold,,False,False,
+1014,mole,mole,mammal,False,True,appearance
+1015,money,money,,False,False,
+1016,mongoose,mongoose,mammal,False,True,appearance
+1017,monkey,monkey,mammal,False,True,appearance
+1018,moose,moose,mammal,False,True,appearance
+1019,mop,mop,tool,False,True,function
+1020,mosquito,mosquito,,False,False,
+1021,mosquito_net,mosquito net,,False,False,
+1022,moss,moss,,False,False,
+1023,moth,moth,,False,False,
+1024,motherboard,motherboard,,False,False,
+1025,motorcycle,motorcycle,vehicle,False,True,function
+1026,mouse1,mouse,mammal,False,True,appearance
+1027,mouse2,mouse,electronic device,False,True,function
+1028,mousepad,mousepad,,False,False,
+1029,mousetrap,mousetrap,,False,False,
+1030,mousse,mousse,,False,False,
+1031,mouth,mouth,,False,False,
+1032,mouthpiece,mouthpiece,sports equipment,False,True,function
+1033,mud,mud,,False,False,
+1034,muff,muff,,False,False,
+1035,muffin,muffin,,False,False,
+1036,mug,mug,container,False,True,function
+1037,mulberry,mulberry,produce,False,True,appearance
+1038,mulch,mulch,,False,False,
+1039,mullet,mullet,,False,False,
+1040,mushroom,mushroom,,False,False,
+1041,music_box,music box,electronic device,False,True,function
+1042,mussel,mussel,,False,False,
+1043,mustache,mustache,,False,False,
+1044,mustard,mustard,,False,False,
+1045,nacho,nacho,,False,False,
+1046,nail,nail,,False,False,
+1047,nail_clippers,nail clippers,tool,False,True,function
+1048,nail_file,nail file,tool,False,True,function
+1049,nail_polish,nail polish,,False,False,
+1050,napkin,napkin,,False,False,
+1051,napkin_ring,napkin ring,,False,False,
+1052,navel,navel,,False,False,
+1053,neck,neck,,False,False,
+1054,necklace,necklace,,False,False,
+1055,needle,needle,tool,False,True,function
+1056,nest,nest,,False,False,
+1057,net,net,,False,False,
+1058,nightshirt,nightshirt,,False,False,
+1059,nightstand,nightstand,container,False,True,function
+1060,noisemaker,noisemaker,,False,False,
+1061,noodle,noodle,,False,False,
+1062,noose,noose,,False,False,
+1063,nose,nose,,False,False,
+1064,notebook,notebook,,False,False,
+1065,notepad,notepad,,False,False,
+1066,nut,nut,,False,False,
+1067,nutcracker,nutcracker,tool,False,True,function
+1068,oar,oar,sports equipment,False,True,function
+1069,oatmeal,oatmeal,,False,False,
+1070,octopus,octopus,,False,False,
+1071,odometer,odometer,,False,False,
+1072,oil,oil,,False,False,
+1073,oilcan,oilcan,container,False,True,function
+1074,okra,okra,produce,False,True,appearance
+1075,olive,olive,,False,False,
+1076,omelet,omelet,,False,False,
+1077,onion,onion,produce,False,True,appearance
+1078,orange,orange,produce,False,True,appearance
+1079,orange_rind,orange rind,,False,False,
+1080,orangutan,orangutan,mammal,False,True,appearance
+1081,orchid,orchid,,False,False,
+1082,organ,organ,,False,False,
+1083,origami,origami,,False,False,
+1084,ostrich,ostrich,,False,False,
+1085,otter,otter,mammal,False,True,appearance
+1086,ottoman,ottoman,,False,False,
+1087,outfit,outfit,,False,False,
+1088,outlet,outlet,,False,False,
+1089,oven,oven,,False,False,
+1090,overalls,overalls,,False,False,
+1091,owl,owl,,False,False,
+1092,oyster,oyster,,False,False,
+1093,pacifier,pacifier,,False,False,
+1094,paddle,paddle,sports equipment,False,True,function
+1095,padlock,padlock,,False,False,
+1096,paint,paint,,False,False,
+1097,paintbrush,paintbrush,tool,False,True,function
+1098,painting,painting,,False,False,
+1099,pajamas,pajamas,,False,False,
+1100,palette,palette,,False,False,
+1101,pallet,pallet,,False,False,
+1102,palm_tree,palm tree,,False,False,
+1103,pan,pan,container,False,True,function
+1104,pancake,pancake,,False,False,
+1105,panda,panda,mammal,False,True,appearance
+1106,panther,panther,mammal,False,True,appearance
+1107,panties,panties,,False,False,
+1108,pants,pants,,False,False,
+1109,pantsuit,pantsuit,,False,False,
+1110,pantyhose,pantyhose,,False,False,
+1111,papaya,papaya,produce,False,True,appearance
+1112,paper,paper,,False,False,
+1113,paper_bag,paper bag,container,False,True,function
+1114,paper_plate,paper plate,,False,False,
+1115,paper_towel,paper towel,,False,False,
+1116,paperclip,paperclip,,False,False,
+1117,paperweight,paperweight,,False,False,
+1118,parachute,parachute,,False,False,
+1119,parfait,parfait,,False,False,
+1120,parking_meter,parking meter,,False,False,
+1121,parrot,parrot,,False,False,
+1122,parsley,parsley,produce,False,True,appearance
+1123,pasta,pasta,,False,False,
+1124,pastry,pastry,,False,False,
+1125,patch,patch,,False,False,
+1126,patty,patty,,False,False,
+1127,payphone,payphone,,False,False,
+1128,pea,pea,produce,False,True,appearance
+1129,peach,peach,produce,False,True,appearance
+1130,peacock,peacock,,False,False,
+1131,peanut,peanut,,False,False,
+1132,peanut_butter,peanut butter,,False,False,
+1133,pear,pear,produce,False,True,appearance
+1134,pearl,pearl,,False,False,
+1135,pecan,pecan,,False,False,
+1136,pedal,pedal,,False,False,
+1137,pedometer,pedometer,,False,False,
+1138,peeler,peeler,tool,False,True,function
+1139,peg,peg,,False,False,
+1140,pelican,pelican,,False,False,
+1141,pen,pen,tool,False,True,function
+1142,pencil,pencil,tool,False,True,function
+1143,pencil_sharpener,pencil sharpener,tool,False,True,function
+1144,pendulum,pendulum,,False,False,
+1145,penguin,penguin,,False,False,
+1146,penholder,penholder,,False,False,
+1147,penlight,penlight,tool,False,True,function
+1148,pennant,pennant,,False,False,
+1149,pepper1,pepper,,False,False,
+1150,pepper2,pepper,produce,False,True,appearance
+1151,pepper_mill,pepper mill,,False,False,
+1152,peppermint,peppermint,,False,False,
+1153,pepperoni,pepperoni,,False,False,
+1154,perfume,perfume,,False,False,
+1155,periscope,periscope,,False,False,
+1156,pesto,pesto,,False,False,
+1157,pet_food,pet food,,False,False,
+1158,petal,petal,,False,False,
+1159,petri_dish,petri dish,container,False,True,function
+1160,pheasant,pheasant,,False,False,
+1161,phone,phone,,False,False,
+1162,phone_booth,phone booth,,False,False,
+1163,photo_booth,photo booth,,False,False,
+1164,photograph,photograph,,False,False,
+1165,piano,piano,,False,False,
+1166,pickax,pickax,tool,False,True,function
+1167,pickle,pickle,,False,False,
+1168,pie,pie,,False,False,
+1169,piecrust,piecrust,,False,False,
+1170,pig,pig,mammal,False,True,appearance
+1171,pigeon,pigeon,,False,False,
+1172,piggy_bank,piggy bank,container,False,True,function
+1173,piglet,piglet,mammal,False,True,appearance
+1174,pill,pill,,False,False,
+1175,pillbox,pillbox,container,False,True,function
+1176,pillow,pillow,,False,False,
+1177,pin,pin,tool,False,True,function
+1178,pinball,pinball,electronic device,False,True,function
+1179,pincushion,pincushion,,False,False,
+1180,pine_needle,pine needle,,False,False,
+1181,pine_tree,pine tree,,False,False,
+1182,pineapple,pineapple,produce,False,True,appearance
+1183,pinecone,pinecone,,False,False,
+1184,ping-pong_table,ping-pong table,sports equipment,False,True,function
+1185,pinwheel,pinwheel,,False,False,
+1186,pipe1,pipe,,False,False,
+1187,pipe2,pipe,,False,False,
+1188,pistachio,pistachio,,False,False,
+1189,pita,pita,,False,False,
+1190,pitcher,pitcher,container,False,True,function
+1191,pitchfork,pitchfork,tool,False,True,function
+1192,pizza,pizza,,False,False,
+1193,place_mat,place mat,,False,False,
+1194,plant,plant,,False,False,
+1195,plaster_cast,plaster cast,,False,False,
+1196,plastic_film,plastic film,,False,False,
+1197,plate,plate,,False,False,
+1198,platypus,platypus,mammal,False,True,appearance
+1199,playing_card,playing card,,False,False,
+1200,playpen,playpen,,False,False,
+1201,pliers,pliers,tool,False,True,function
+1202,plug,plug,,False,False,
+1203,plum,plum,produce,False,True,appearance
+1204,plunger,plunger,tool,False,True,function
+1205,pocket,pocket,container,False,True,function
+1206,pocket_watch,pocket watch,,False,False,
+1207,pocketknife,pocketknife,tool,False,True,function
+1208,pogo_stick,pogo stick,,False,False,
+1209,poinsettia,poinsettia,,False,False,
+1210,poker,poker,tool,False,True,function
+1211,polar_bear,polar bear,mammal,False,True,appearance
+1212,polaroid,polaroid,,False,False,
+1213,pole,pole,,False,False,
+1214,police_car,police car,vehicle,False,True,function
+1215,polisher,polisher,tool,False,True,function
+1216,polo_shirt,polo shirt,,False,False,
+1217,polygraph,polygraph,electronic device,False,True,function
+1218,pom-pom,pom-pom,,False,False,
+1219,pomegranate,pomegranate,produce,False,True,appearance
+1220,pony,pony,mammal,False,True,appearance
+1221,poodle,poodle,mammal,False,True,appearance
+1222,pool_table,pool table,,False,False,
+1223,popcorn,popcorn,,False,False,
+1224,poppy,poppy,,False,False,
+1225,popsicle,popsicle,,False,False,
+1226,porcupine,porcupine,mammal,False,True,appearance
+1227,porthole,porthole,,False,False,
+1228,possum,possum,mammal,False,True,appearance
+1229,poster,poster,,False,False,
+1230,pot,pot,container,False,True,function
+1231,potato,potato,produce,False,True,appearance
+1232,potholder,potholder,,False,False,
+1233,pothole,pothole,,False,False,
+1234,potpie,potpie,,False,False,
+1235,potpourri,potpourri,,False,False,
+1236,powder,powder,,False,False,
+1237,power_line,power line,,False,False,
+1238,praying_mantis,praying mantis,,False,False,
+1239,pretzel,pretzel,,False,False,
+1240,printer,printer,electronic device,False,True,function
+1241,prism,prism,,False,False,
+1242,projector,projector,electronic device,False,True,function
+1243,propeller,propeller,,False,False,
+1244,prune,prune,produce,False,True,appearance
+1245,puck,puck,sports equipment,False,True,function
+1246,pudding,pudding,,False,False,
+1247,puddle,puddle,,False,False,
+1248,puffin,puffin,,False,False,
+1249,pug,pug,mammal,False,True,appearance
+1250,pulley,pulley,,False,False,
+1251,pulpit,pulpit,,False,False,
+1252,pump,pump,,False,False,
+1253,pumpkin,pumpkin,produce,False,True,appearance
+1254,punch1,punch,,False,False,
+1255,punch2,punch,tool,False,True,function
+1256,punching_bag,punching bag,sports equipment,False,True,function
+1257,puppet,puppet,,False,False,
+1258,puppy,puppy,mammal,False,True,appearance
+1259,purse,purse,container,False,True,function
+1260,quad,quad,vehicle,False,True,function
+1261,quesadilla,quesadilla,,False,False,
+1262,quiche,quiche,,False,False,
+1263,quill,quill,tool,False,True,function
+1264,quilt,quilt,,False,False,
+1265,rabbit,rabbit,mammal,False,True,appearance
+1266,raccoon,raccoon,mammal,False,True,appearance
+1267,racehorse,racehorse,,False,False,
+1268,rack1,rack,,False,False,
+1269,rack2,rack,,False,False,
+1270,racket,racket,sports equipment,False,True,function
+1271,radar,radar,,False,False,
+1272,radiator,radiator,,False,False,
+1273,radio,radio,electronic device,False,True,function
+1274,radish,radish,produce,False,True,appearance
+1275,raft,raft,vehicle,False,True,function
+1276,rag,rag,,False,False,
+1277,railing,railing,,False,False,
+1278,rain_gauge,rain gauge,,False,False,
+1279,raincoat,raincoat,,False,False,
+1280,raisin,raisin,produce,False,True,appearance
+1281,rake,rake,tool,False,True,function
+1282,ram,ram,mammal,False,True,appearance
+1283,ramp,ramp,,False,False,
+1284,raspberry,raspberry,produce,False,True,appearance
+1285,rat,rat,mammal,False,True,appearance
+1286,ratchet,ratchet,tool,False,True,function
+1287,rattle,rattle,,False,False,
+1288,rattlesnake,rattlesnake,,False,False,
+1289,ravioli,ravioli,,False,False,
+1290,razor,razor,tool,False,True,function
+1291,razor_blade,razor blade,,False,False,
+1292,ready_meal,ready meal,,False,False,
+1293,rearview_mirror,rearview mirror,,False,False,
+1294,recliner,recliner,,False,False,
+1295,record,record,,False,False,
+1296,record_player,record player,electronic device,False,True,function
+1297,recorder,recorder,,False,False,
+1298,red_carpet,red carpet,,False,False,
+1299,reel,reel,,False,False,
+1300,refrigerator,refrigerator,electronic device,False,True,function
+1301,reindeer,reindeer,mammal,False,True,appearance
+1302,remote_control,remote control,electronic device,False,True,function
+1303,retainer,retainer,,False,False,
+1304,revolver,revolver,,False,False,
+1305,revolving_door,revolving door,,False,False,
+1306,rhinoceros,rhinoceros,mammal,False,True,appearance
+1307,rhubarb,rhubarb,produce,False,True,appearance
+1308,ribbon,ribbon,,False,False,
+1309,rice,rice,,False,False,
+1310,rickshaw,rickshaw,vehicle,False,True,function
+1311,rifle,rifle,,False,False,
+1312,rim,rim,,False,False,
+1313,ring,ring,,False,False,
+1314,riser,riser,,False,False,
+1315,road_sign,road sign,,False,False,
+1316,roadsweeper,roadsweeper,vehicle,False,True,function
+1317,robe,robe,,False,False,
+1318,robot,robot,,False,False,
+1319,rock,rock,,False,False,
+1320,rocket,rocket,vehicle,False,True,function
+1321,rocking_chair,rocking chair,,False,False,
+1322,rocking_horse,rocking horse,,False,False,
+1323,roll,roll,,False,False,
+1324,roller,roller,,False,False,
+1325,roller_coaster,roller coaster,,False,False,
+1326,rollerblade,rollerblade,sports equipment,False,True,function
+1327,rollerskate,rollerskate,sports equipment,False,True,function
+1328,rolling_pin,rolling pin,tool,False,True,function
+1329,roof_rack,roof rack,,False,False,
+1330,rooster,rooster,,False,False,
+1331,root,root,,False,False,
+1332,rope,rope,tool,False,True,function
+1333,rosary,rosary,,False,False,
+1334,rose,rose,,False,False,
+1335,roulette_wheel,roulette wheel,,False,False,
+1336,router,router,electronic device,False,True,function
+1337,rubber_band,rubber band,,False,False,
+1338,ruby,ruby,,False,False,
+1339,rudder,rudder,,False,False,
+1340,rug,rug,,False,False,
+1341,ruler,ruler,tool,False,True,function
+1342,rust,rust,,False,False,
+1343,saddle,saddle,sports equipment,False,True,function
+1344,safety_pin,safety pin,,False,False,
+1345,saffron,saffron,,False,False,
+1346,sail,sail,,False,False,
+1347,sailboat,sailboat,vehicle,False,True,function
+1348,salad,salad,,False,False,
+1349,salami,salami,,False,False,
+1350,saltshaker,saltshaker,container,False,True,function
+1351,sand,sand,,False,False,
+1352,sandal,sandal,,False,False,
+1353,sandbag,sandbag,container,False,True,function
+1354,sandbox,sandbox,,False,False,
+1355,sandcastle,sandcastle,,False,False,
+1356,sandpaper,sandpaper,tool,False,True,function
+1357,sandwich,sandwich,,False,False,
+1358,sarcophagus,sarcophagus,container,False,True,function
+1359,sardine,sardine,,False,False,
+1360,satellite,satellite,,False,False,
+1361,satellite_dish,satellite dish,,False,False,
+1362,sauce,sauce,,False,False,
+1363,saucer,saucer,,False,False,
+1364,sauerkraut,sauerkraut,,False,False,
+1365,sausage,sausage,,False,False,
+1366,saw,saw,tool,False,True,function
+1367,sawhorse,sawhorse,tool,False,True,function
+1368,saxophone,saxophone,,False,False,
+1369,scaffold,scaffold,,False,False,
+1370,scaffolding,scaffolding,,False,False,
+1371,scale,scale,,False,False,
+1372,scallion,scallion,produce,False,True,appearance
+1373,scallop,scallop,,False,False,
+1374,scalpel,scalpel,tool,False,True,function
+1375,scanner,scanner,electronic device,False,True,function
+1376,scarecrow,scarecrow,,False,False,
+1377,scarf,scarf,,False,False,
+1378,school_bus,school bus,vehicle,False,True,function
+1379,scissors,scissors,tool,False,True,function
+1380,scone,scone,,False,False,
+1381,scoop,scoop,tool,False,True,function
+1382,scooter,scooter,vehicle,False,True,function
+1383,scoreboard,scoreboard,,False,False,
+1384,scorpion,scorpion,,False,False,
+1385,scrabble,scrabble,,False,False,
+1386,scrambled_egg,scrambled egg,,False,False,
+1387,scraper,scraper,tool,False,True,function
+1388,screen1,screen,electronic device,False,True,function
+1389,screen2,screen,,False,False,
+1390,screw,screw,,False,False,
+1391,screwdriver,screwdriver,tool,False,True,function
+1392,scuba,scuba,sports equipment,False,True,function
+1393,sea_urchin,sea urchin,,False,False,
+1394,seafood,seafood,,False,False,
+1395,seagull,seagull,,False,False,
+1396,seahorse,seahorse,,False,False,
+1397,seal,seal,mammal,False,True,appearance
+1398,seaplane,seaplane,vehicle,False,True,function
+1399,seatbelt,seatbelt,,False,False,
+1400,seaweed,seaweed,,False,False,
+1401,seed,seed,,False,False,
+1402,seesaw,seesaw,,False,False,
+1403,seismograph,seismograph,,False,False,
+1404,sequin,sequin,,False,False,
+1405,sewage,sewage,,False,False,
+1406,sewing_kit,sewing kit,,False,False,
+1407,sewing_machine,sewing machine,electronic device,False,True,function
+1408,shaker,shaker,container,False,True,function
+1409,shark,shark,,False,False,
+1410,shaving_cream,shaving cream,,False,False,
+1411,shawl,shawl,,False,False,
+1412,shears,shears,tool,False,True,function
+1413,sheath,sheath,,False,False,
+1414,sheep,sheep,mammal,False,True,appearance
+1415,sheet,sheet,,False,False,
+1416,shelf,shelf,,False,False,
+1417,shell1,shell,,False,False,
+1418,shell2,shell,,False,False,
+1419,shell3,shell,,False,False,
+1420,shield,shield,,False,False,
+1421,ship,ship,vehicle,False,True,function
+1422,shirt,shirt,,False,False,
+1423,shoe,shoe,,False,False,
+1424,shoe_polish,shoe polish,,False,False,
+1425,shoehorn,shoehorn,,False,False,
+1426,shoelace,shoelace,,False,False,
+1427,shopping_basket,shopping basket,container,False,True,function
+1428,shopping_cart,shopping cart,container,False,True,function
+1429,shortbread,shortbread,,False,False,
+1430,shorts,shorts,,False,False,
+1431,shoulder,shoulder,,False,False,
+1432,shovel,shovel,tool,False,True,function
+1433,shower,shower,,False,False,
+1434,shower_cap,shower cap,,False,False,
+1435,shower_curtain,shower curtain,,False,False,
+1436,showerhead,showerhead,,False,False,
+1437,shredder,shredder,electronic device,False,True,function
+1438,shrimp,shrimp,,False,False,
+1439,shuffleboard,shuffleboard,,False,False,
+1440,shutter,shutter,,False,False,
+1441,sickle,sickle,tool,False,True,function
+1442,sidecar,sidecar,,False,False,
+1443,sifter,sifter,,False,False,
+1444,silicone,silicone,,False,False,
+1445,silverware,silverware,,False,False,
+1446,sim_card,sim card,,False,False,
+1447,sink,sink,,False,False,
+1448,siren,siren,,False,False,
+1449,skateboard,skateboard,,True,False,
+1450,skeleton,skeleton,,False,False,
+1451,skewer,skewer,,False,False,
+1452,ski,ski,sports equipment,False,True,function
+1453,ski_boots,ski boots,sports equipment,False,True,function
+1454,ski_lift,ski lift,,False,False,
+1455,ski_pole,ski pole,sports equipment,False,True,function
+1456,skin,skin,,False,False,
+1457,skirt,skirt,,False,False,
+1458,skull,skull,,False,False,
+1459,skunk,skunk,mammal,False,True,appearance
+1460,sled,sled,,True,False,
+1461,sledgehammer,sledgehammer,tool,False,True,function
+1462,sleeping_bag,sleeping bag,,False,False,
+1463,slicer,slicer,electronic device,False,True,function
+1464,slide,slide,,False,False,
+1465,slime,slime,,False,False,
+1466,sling,sling,,False,False,
+1467,slingshot,slingshot,,False,False,
+1468,slipper,slipper,,False,False,
+1469,slot,slot,,False,False,
+1470,slot_machine,slot machine,electronic device,False,True,function
+1471,sloth,sloth,mammal,False,True,appearance
+1472,slug,slug,,False,False,
+1473,smoke_alarm,smoke alarm,electronic device,False,True,function
+1474,smoothie,smoothie,,False,False,
+1475,snack,snack,,False,False,
+1476,snail,snail,,False,False,
+1477,snake,snake,,False,False,
+1478,snorkel,snorkel,sports equipment,False,True,function
+1479,snow,snow,,False,False,
+1480,snowball,snowball,,False,False,
+1481,snowboard,snowboard,sports equipment,False,True,function
+1482,snowman,snowman,,False,False,
+1483,snowmobile,snowmobile,vehicle,False,True,function
+1484,snowplow,snowplow,vehicle,False,True,function
+1485,snowshoe,snowshoe,sports equipment,False,True,function
+1486,snowsuit,snowsuit,,False,False,
+1487,soap,soap,,False,False,
+1488,soccer_ball,soccer ball,sports equipment,False,True,function
+1489,sock,sock,,False,False,
+1490,soda,soda,,False,False,
+1491,soda_fountain,soda fountain,,False,False,
+1492,sofa_bed,sofa bed,,False,False,
+1493,solar_panel,solar panel,,False,False,
+1494,soldering_iron,soldering iron,tool,False,True,function
+1495,sombrero,sombrero,,False,False,
+1496,sonogram,sonogram,,False,False,
+1497,sorbet,sorbet,,False,False,
+1498,souffle,souffle,,False,False,
+1499,soup,soup,,False,False,
+1500,soy_sauce,soy sauce,,False,False,
+1501,space_shuttle,space shuttle,vehicle,False,True,function
+1502,spacesuit,spacesuit,,False,False,
+1503,spaghetti,spaghetti,,False,False,
+1504,spam,spam,,False,False,
+1505,spareribs,spareribs,,False,False,
+1506,spark_plug,spark plug,,False,False,
+1507,sparkler,sparkler,,False,False,
+1508,spatula,spatula,tool,False,True,function
+1509,speaker,speaker,,False,False,
+1510,spear,spear,,False,False,
+1511,speedboat,speedboat,vehicle,False,True,function
+1512,speedometer,speedometer,,False,False,
+1513,spider,spider,,False,False,
+1514,spider_web,spider web,,False,False,
+1515,spinach,spinach,produce,False,True,appearance
+1516,splinter,splinter,,False,False,
+1517,sponge,sponge,,False,False,
+1518,spool,spool,,False,False,
+1519,spoon,spoon,tool,False,True,function
+1520,spout,spout,,False,False,
+1521,spring_roll,spring roll,,False,False,
+1522,springboard,springboard,sports equipment,False,True,function
+1523,sprinkler,sprinkler,,False,False,
+1524,sprouts,sprouts,produce,False,True,appearance
+1525,spur,spur,,False,False,
+1526,squash,squash,produce,False,True,appearance
+1527,squeegee,squeegee,tool,False,True,function
+1528,squid,squid,,False,False,
+1529,squirrel,squirrel,mammal,False,True,appearance
+1530,squirt_gun,squirt gun,,False,False,
+1531,stained_glass,stained glass,,False,False,
+1532,stair,stair,,False,False,
+1533,stake,stake,,False,False,
+1534,stalagmite,stalagmite,,False,False,
+1535,stamp1,stamp,,False,False,
+1536,stamp2,stamp,tool,False,True,function
+1537,staple,staple,,False,False,
+1538,staple_gun,staple gun,tool,False,True,function
+1539,stapler,stapler,,False,False,
+1540,star_fruit,star fruit,produce,False,True,appearance
+1541,starfish,starfish,,False,False,
+1542,station_wagon,station wagon,vehicle,False,True,function
+1543,statue,statue,,False,False,
+1544,steak,steak,,False,False,
+1545,steamroller,steamroller,vehicle,False,True,function
+1546,steering_wheel,steering wheel,,False,False,
+1547,stem,stem,,False,False,
+1548,step_stool,step stool,,False,False,
+1549,stereo,stereo,electronic device,False,True,function
+1550,stethoscope,stethoscope,,False,False,
+1551,stew,stew,,False,False,
+1552,stick,stick,,False,False,
+1553,sticker,sticker,,False,False,
+1554,stiletto,stiletto,,False,False,
+1555,stilt,stilt,,False,False,
+1556,stingray,stingray,,False,False,
+1557,stir_fry,stir fry,,False,False,
+1558,stirrup,stirrup,,False,False,
+1559,stockings,stockings,,False,False,
+1560,stomach,stomach,,False,False,
+1561,stool,stool,,False,False,
+1562,stopwatch,stopwatch,sports equipment,False,True,function
+1563,stove1,stove,,False,False,
+1564,stove2,stove,,False,False,
+1565,straightjacket,straightjacket,,False,False,
+1566,strainer,strainer,,False,False,
+1567,strap,strap,,False,False,
+1568,straw1,straw,,False,False,
+1569,straw2,straw,,False,False,
+1570,strawberry,strawberry,produce,False,True,appearance
+1571,streetlight,streetlight,,False,False,
+1572,stretcher,stretcher,,False,False,
+1573,string_cheese,string cheese,,False,False,
+1574,stroller,stroller,vehicle,False,True,function
+1575,stuffing,stuffing,,False,False,
+1576,stump,stump,,False,False,
+1577,submarine,submarine,vehicle,False,True,function
+1578,subway,subway,vehicle,False,True,function
+1579,sugar_cube,sugar cube,,False,False,
+1580,suit,suit,,False,False,
+1581,suitcase,suitcase,container,False,True,function
+1582,sundae,sundae,,False,False,
+1583,sundial,sundial,,False,False,
+1584,sunflower,sunflower,,False,False,
+1585,sunglasses,sunglasses,,False,False,
+1586,sunroof,sunroof,,False,False,
+1587,surfboard,surfboard,sports equipment,False,True,function
+1588,sushi,sushi,,False,False,
+1589,suspenders,suspenders,,False,False,
+1590,swab,swab,,False,False,
+1591,swan,swan,,False,False,
+1592,sweater,sweater,,False,False,
+1593,sweatsuit,sweatsuit,,False,False,
+1594,sweeper,sweeper,tool,False,True,function
+1595,sweet_potato,sweet potato,produce,False,True,appearance
+1596,swimming_pool,swimming pool,container,False,True,function
+1597,swimsuit,swimsuit,,False,False,
+1598,swing,swing,,False,False,
+1599,swing_set,swing set,,False,False,
+1600,switch,switch,,False,False,
+1601,swizzle_stick,swizzle stick,,False,False,
+1602,sword,sword,,False,False,
+1603,swordfish,swordfish,,False,False,
+1604,syringe,syringe,container,False,True,function
+1605,syrup,syrup,,False,False,
+1606,t-shirt,t-shirt,,False,False,
+1607,tab,tab,,False,False,
+1608,table,table,,False,False,
+1609,tablecloth,tablecloth,,False,False,
+1610,tablet,tablet,electronic device,False,True,function
+1611,tack,tack,,False,False,
+1612,tackle,tackle,,False,False,
+1613,taco,taco,,False,False,
+1614,tadpole,tadpole,,False,False,
+1615,taffy,taffy,,False,False,
+1616,tag,tag,,False,False,
+1617,taillight,taillight,,False,False,
+1618,tamale,tamale,,False,False,
+1619,tambourine,tambourine,,False,False,
+1620,tank1,tank,,False,False,
+1621,tank2,tank,container,False,True,function
+1622,tape,tape,,False,False,
+1623,tape_measure,tape measure,tool,False,True,function
+1624,tape_recorder,tape recorder,electronic device,False,True,function
+1625,tapestry,tapestry,,False,False,
+1626,tarantula,tarantula,,False,False,
+1627,target,target,sports equipment,False,True,function
+1628,tarp,tarp,,False,False,
+1629,tattoo,tattoo,,False,False,
+1630,taxi,taxi,vehicle,False,True,function
+1631,tea,tea,,False,False,
+1632,teabag,teabag,,False,False,
+1633,teacup,teacup,container,False,True,function
+1634,teapot,teapot,container,False,True,function
+1635,teddy_bear,teddy bear,,False,False,
+1636,tee,tee,sports equipment,False,True,function
+1637,teepee,teepee,,False,False,
+1638,telegraph,telegraph,,False,False,
+1639,telephone_pole,telephone pole,,False,False,
+1640,telescope,telescope,,False,False,
+1641,television,television,electronic device,False,True,function
+1642,tennis_ball,tennis ball,sports equipment,False,True,function
+1643,tent,tent,container,False,True,function
+1644,terrarium,terrarium,container,False,True,function
+1645,test_tube,test tube,container,False,True,function
+1646,thermometer,thermometer,,False,False,
+1647,thermos,thermos,container,False,True,function
+1648,thermostat,thermostat,,False,False,
+1649,thimble,thimble,,False,False,
+1650,thorn,thorn,,False,False,
+1651,thread,thread,,False,False,
+1652,throne,throne,,False,False,
+1653,thumb,thumb,,False,False,
+1654,thumbtack,thumbtack,,False,False,
+1655,tiara,tiara,,False,False,
+1656,tick,tick,,False,False,
+1657,ticktacktoe,ticktacktoe,,False,False,
+1658,tie,tie,,False,False,
+1659,tiger,tiger,mammal,False,True,appearance
+1660,tile,tile,,False,False,
+1661,timer,timer,,False,False,
+1662,tinsel,tinsel,,False,False,
+1663,tiramisu,tiramisu,,False,False,
+1664,toad,toad,,False,False,
+1665,toast,toast,,False,False,
+1666,toaster,toaster,electronic device,False,True,function
+1667,toaster_oven,toaster oven,electronic device,False,True,function
+1668,toe,toe,,False,False,
+1669,toga,toga,,False,False,
+1670,toilet,toilet,,False,False,
+1671,toilet_paper,toilet paper,,False,False,
+1672,tomato,tomato,produce,False,True,appearance
+1673,tomato_sauce,tomato sauce,,False,False,
+1674,tongs,tongs,tool,False,True,function
+1675,tongue,tongue,,False,False,
+1676,tool,tool,tool,False,True,function
+1677,toolbox,toolbox,container,False,True,function
+1678,tooth,tooth,,False,False,
+1679,toothbrush,toothbrush,,False,False,
+1680,toothpaste,toothpaste,,False,False,
+1681,toothpick,toothpick,,False,False,
+1682,top_hat,top hat,,False,False,
+1683,torch,torch,,False,False,
+1684,torpedo,torpedo,,False,False,
+1685,torso,torso,,False,False,
+1686,tortellini,tortellini,,False,False,
+1687,tortilla,tortilla,,False,False,
+1688,tostada,tostada,,False,False,
+1689,totem_pole,totem pole,,False,False,
+1690,toucan,toucan,,False,False,
+1691,touchpad,touchpad,,False,False,
+1692,towel,towel,,False,False,
+1693,towel_rack,towel rack,,False,False,
+1694,toy,toy,,False,False,
+1695,tractor,tractor,vehicle,False,True,function
+1696,traffic_light,traffic light,,False,False,
+1697,trailer,trailer,,False,False,
+1698,train,train,vehicle,False,True,function
+1699,train_car,train car,,False,False,
+1700,train_set,train set,,False,False,
+1701,trampoline,trampoline,sports equipment,False,True,function
+1702,trap,trap,,False,False,
+1703,trapdoor,trapdoor,,False,False,
+1704,trashcan,trashcan,container,False,True,function
+1705,tray,tray,,False,False,
+1706,treadmill,treadmill,,True,False,
+1707,treasure,treasure,,False,False,
+1708,tree,tree,,False,False,
+1709,tree_trunk,tree trunk,,False,False,
+1710,triangle,triangle,,False,False,
+1711,tricycle,tricycle,vehicle,False,True,function
+1712,trident,trident,tool,False,True,function
+1713,trigger,trigger,,False,False,
+1714,tripod,tripod,,False,False,
+1715,trolley,trolley,vehicle,False,True,function
+1716,trombone,trombone,,False,False,
+1717,trophy,trophy,,False,False,
+1718,trough,trough,,False,False,
+1719,trowel,trowel,tool,False,True,function
+1720,truck,truck,vehicle,False,True,function
+1721,trumpet,trumpet,,False,False,
+1722,trunk,trunk,container,False,True,function
+1723,tuba,tuba,,False,False,
+1724,tube_top,tube top,,False,False,
+1725,tugboat,tugboat,vehicle,False,True,function
+1726,tulip,tulip,,False,False,
+1727,tumbleweed,tumbleweed,,False,False,
+1728,tuning_fork,tuning fork,,False,False,
+1729,tupperware,tupperware,container,False,True,function
+1730,turban,turban,,False,False,
+1731,turbine,turbine,,False,False,
+1732,turf,turf,,False,False,
+1733,turkey,turkey,,False,False,
+1734,turnstile,turnstile,,False,False,
+1735,turntable,turntable,electronic device,False,True,function
+1736,turtle,turtle,,False,False,
+1737,turtleneck,turtleneck,,False,False,
+1738,tuxedo,tuxedo,,False,False,
+1739,tweezers,tweezers,tool,False,True,function
+1740,twig,twig,,False,False,
+1741,typewriter,typewriter,,False,False,
+1742,ukulele,ukulele,,False,False,
+1743,umbrella,umbrella,,False,False,
+1744,undershirt,undershirt,,False,False,
+1745,underwear,underwear,,False,False,
+1746,unicycle,unicycle,vehicle,False,True,function
+1747,uniform,uniform,,False,False,
+1748,urinal,urinal,,False,False,
+1749,urn,urn,container,False,True,function
+1750,vacuum,vacuum,,True,False,
+1751,valve,valve,,False,False,
+1752,van,van,vehicle,False,True,function
+1753,vase,vase,container,False,True,function
+1754,vegetable,vegetable,produce,False,True,appearance
+1755,veil,veil,,False,False,
+1756,velcro,velcro,,False,False,
+1757,vending_machine,vending machine,electronic device,False,True,function
+1758,vent,vent,,False,False,
+1759,vest,vest,,False,False,
+1760,vial,vial,container,False,True,function
+1761,videocassette,videocassette,,False,False,
+1762,videogame,videogame,,False,False,
+1763,viewfinder,viewfinder,,False,False,
+1764,violin,violin,,False,False,
+1765,vise,vise,tool,False,True,function
+1766,visor,visor,,False,False,
+1767,volleyball,volleyball,sports equipment,False,True,function
+1768,vulture,vulture,,False,False,
+1769,wafer,wafer,,False,False,
+1770,waffle,waffle,,False,False,
+1771,waffle_iron,waffle iron,electronic device,False,True,function
+1772,wagon,wagon,vehicle,False,True,function
+1773,walker1,walker,,False,False,
+1774,walker2,walker,,False,False,
+1775,wall,wall,,False,False,
+1776,wallet,wallet,container,False,True,function
+1777,wallpaper,wallpaper,,False,False,
+1778,walnut,walnut,,False,False,
+1779,walrus,walrus,mammal,False,True,appearance
+1780,wand,wand,,False,False,
+1781,warthog,warthog,mammal,False,True,appearance
+1782,washboard,washboard,,False,False,
+1783,washcloth,washcloth,,False,False,
+1784,washing_machine,washing machine,electronic device,False,True,function
+1785,wasp,wasp,,False,False,
+1786,watch,watch,,False,False,
+1787,water_bottle,water bottle,container,False,True,function
+1788,water_cooler,water cooler,,False,False,
+1789,water_filter,water filter,,False,False,
+1790,water_fountain,water fountain,,False,False,
+1791,water_heater,water heater,,True,False,
+1792,watering_can,watering can,,True,False,
+1793,watermelon,watermelon,produce,False,True,appearance
+1794,waterwheel,waterwheel,,False,False,
+1795,wax,wax,,False,False,
+1796,wax_paper,wax paper,,False,False,
+1797,weasel,weasel,mammal,False,True,appearance
+1798,weather_vane,weather vane,,False,False,
+1799,webcam,webcam,electronic device,False,True,function
+1800,wedding_cake,wedding cake,,False,False,
+1801,wedge,wedge,tool,False,True,function
+1802,weed,weed,,False,False,
+1803,wetsuit,wetsuit,sports equipment,False,True,function
+1804,whale,whale,mammal,False,True,appearance
+1805,wheat,wheat,,False,False,
+1806,wheel,wheel,,False,False,
+1807,wheelbarrow,wheelbarrow,container,False,True,function
+1808,wheelchair,wheelchair,vehicle,False,True,function
+1809,whip,whip,,False,False,
+1810,whipped_cream,whipped cream,,False,False,
+1811,whisk,whisk,,False,False,
+1812,whistle,whistle,,False,False,
+1813,whiteboard,whiteboard,,False,False,
+1814,whoopee_cushion,whoopee cushion,,False,False,
+1815,wick,wick,,False,False,
+1816,wig,wig,,False,False,
+1817,wind_chimes,wind chimes,,False,False,
+1818,window,window,,False,False,
+1819,windowsill,windowsill,,False,False,
+1820,windshield,windshield,,False,False,
+1821,windshield_wiper,windshield wiper,,False,False,
+1822,windsock,windsock,,False,False,
+1823,wine,wine,,False,False,
+1824,wine_bottle,wine bottle,container,False,True,function
+1825,wine_cooler,wine cooler,container,False,True,function
+1826,wineglass,wineglass,container,False,True,function
+1827,wing,wing,,False,False,
+1828,wire,wire,,False,False,
+1829,wire_cutters,wire cutters,tool,False,True,function
+1830,wok,wok,container,False,True,function
+1831,wolf,wolf,mammal,False,True,appearance
+1832,woman,woman,,False,False,
+1833,wood,wood,,False,False,
+1834,wooden_leg,wooden leg,,False,False,
+1835,workbench,workbench,,False,False,
+1836,worm,worm,,False,False,
+1837,wrap,wrap,,False,False,
+1838,wrapping_paper,wrapping paper,,False,False,
+1839,wreath,wreath,,False,False,
+1840,wreck,wreck,,False,False,
+1841,wrench,wrench,tool,False,True,function
+1842,wrist,wrist,,False,False,
+1843,xylophone,xylophone,,False,False,
+1844,yacht,yacht,vehicle,False,True,function
+1845,yak,yak,mammal,False,True,appearance
+1846,yarn,yarn,,False,False,
+1847,yo-yo,yo-yo,,False,False,
+1848,yogurt,yogurt,,False,False,
+1849,yoke,yoke,,False,False,
+1850,yolk,yolk,,False,False,
+1851,zebra,zebra,mammal,False,True,appearance
+1852,zipper,zipper,,False,False,
+1853,zucchini,zucchini,produce,False,True,appearance
